@@ -15,7 +15,7 @@
 * Projektmoment: Tobias
 * [Konfliktkontrakt](https://github.com/1DV611/effect-reklambyra/wiki/Konfliktkontrakt): Peter 
 * [Risklista](https://github.com/1DV611/effect-reklambyra/wiki/Risklista): Rasmus
-* Läs minst en projektrapport till nästa handledning.
+* [Läs minst en projektrapport till nästa handledning.](https://coursepress.lnu.se/kurs/mjukvaruutvecklingsprojekt-i-grupp/projektet/slutrapport/)
 * Ambitionsnivåer: Göra så gott vi kan.
 * [Iterationsplan](https://github.com/1DV611/effect-reklambyra/projects/1): Lars
 * Kom igång med era individuella tidsloggar.
