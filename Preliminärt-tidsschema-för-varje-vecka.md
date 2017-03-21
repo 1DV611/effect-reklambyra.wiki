@@ -2,6 +2,8 @@ Varje vecka(Iteration) ska 20 timmar uppnås av varje gruppmedlem.
 
 ### Tider (Tanken är att alla gruppmedlemmmar ska närvara så vi får ett bra sammarbete och kan man inte närvara så har man ett personligt ansvar att ta igen tiden.)
 
+Börjar kl 10:00 i Google-hangout.
+
 Mån: 10:00-16:00
 
 Tis: 10:00-16:00
