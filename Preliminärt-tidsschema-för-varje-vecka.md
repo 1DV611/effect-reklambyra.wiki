@@ -16,7 +16,7 @@ Ons: 10:00-16:00
 (= 18 timmar.)
 
 #### Övrigt:
-2 timmar flexibelt att lägga själv som man känner för varje vecka.
+2 timmar flexibelt att lägga upp själv som man känner för varje vecka.
 
 
 
