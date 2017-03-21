@@ -22,6 +22,7 @@ Syftet med X är att lösa problemet med (...).
 ## Projektets övergripande mål
 
 ## Resursplan
+200 timmar x 5 studenter
 
 ## Tidplan
 Projektet ska levereras till ER senast 9 juni 2017. 
