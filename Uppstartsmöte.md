@@ -10,7 +10,7 @@
 * [Projektplan](https://github.com/1DV611/effect-reklambyra/wiki/Projektplansmall): Meri/Tobias
 * En kontakt skall etableras med er kund, gärna ett kundmöte denna vecka om det går.
 * Tider för möten: Gärna förmiddag
-* Handledarmöte bokas (Maila tre förslag på tider till Handledare).
+* [Handledarmöte bokas (Maila tre förslag på tider till Handledare).](http://beta.doodle.com/poll/tghqzkerb4irw2be)
 * [GitHub-repo](https://github.com/1DV611/effect-reklambyra): Tobias
 * Projektmoment: Tobias
 * [Konfliktkontrakt](https://github.com/1DV611/effect-reklambyra/wiki/Konfliktkontrakt): Peter 
