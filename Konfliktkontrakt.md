@@ -9,3 +9,5 @@ För att projektet skall flyta på så behöver vi dokumentera vad vi förvänta
 * Finns det gnissel i maskineriet så har vi ett gemensamt ansvar att ta upp det. Identifiering av eventuella avvikelser görs som stående punkt på veckomöten. Konsekvens av kontraktsbrott bestäms på samma möte.
 * Om vi märker att kontraktet inte återspeglar hur vi arbetar eller vill arbeta så tar vi ett gemensamt beslut om ändringar, gör ändringar av kontraktet och först därefter förändrar vi vårt sätt att arbeta.
 
+Signerad av:
+* Peter
