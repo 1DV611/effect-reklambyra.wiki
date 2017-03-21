@@ -26,4 +26,5 @@ Följande tidsförslag har skickats:
 * [Läs minst en projektrapport till nästa handledning.](https://coursepress.lnu.se/kurs/mjukvaruutvecklingsprojekt-i-grupp/projektet/slutrapport/)
 * Ambitionsnivåer: Göra så gott vi kan.
 * [Iterationsplan](https://github.com/1DV611/effect-reklambyra/projects/1): Lars
-* Kom igång med era individuella tidsloggar.
+* Kom igång med era individuella tidsloggar.<br />
+Jag (Meri) föreslår att vi använder [Toggl](https://www.toggl.com) för våra individuellaa tidsloggar och då kan vi också (om vi vill) dela dem med varandra.
