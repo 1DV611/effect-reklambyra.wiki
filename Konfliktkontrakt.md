@@ -13,3 +13,4 @@ Signerad av:
 * Peter
 * Tobias Johansson
 * Meri Stakovska
+* Rasmus Karlsson
