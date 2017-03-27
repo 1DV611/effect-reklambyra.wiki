@@ -1,5 +1,5 @@
 # Bakgrund och problembeskrivning
-Varje månad hämtar Effekt Reklambyrå ut statistik manuellt ifrån sociala medier för sina kunders räkning. Denna statistik presenteras sedan i form av en rapport till kund. Effekt reklambyrå hoppas på att effektivisera processen med hjälp av en applikation. Denna applikation har behov att kunna hantera kunder och gärna presentera rapporten på ett grafiskt tilltalande sätt till kund och gärna även kunna sparas som en PDF.
+Varje månad hämtar Effekt Reklambyrå ut statistik manuellt ifrån sociala medier för sina kunders räkning. Denna statistik presenteras sedan i form av en rapport till kund. Effekt Reklambyrå hoppas på att effektivisera processen med hjälp av en applikation. Denna applikation har behov att kunna hantera kunder och gärna presentera rapporten på ett grafiskt tilltalande sätt till kund och gärna även kunna sparas som en PDF.
 
 Hur skapas en applikation som hanterar kunder och presenterar deras statistik effektivt?
 
