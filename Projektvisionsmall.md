@@ -20,6 +20,10 @@ Netvibes hjälper till med att presentera ett dashboard som är mer varumärkess
 
 # Baskrav
 
+* BK 1: Hantera kunder och kunders data ifrån sociala medier.
+* BK 2: Presentera informationen från kunderna på sociala medier som en sammanställning på ett grafiskt tilltalande sätt genom en rapport.
+* BK 3: Kunna spara ned rapporten på något sätt (PDF).
+
 # Tekniker
 
 * PHP
