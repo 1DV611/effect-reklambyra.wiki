@@ -16,3 +16,8 @@ Företag som vill ha en sammanställning om deras aktivitet på sociala medier.
 # Baskrav
 
 # Tekniker
+
+* PHP
+* JavaScript (ECMAScript 5)
+* Node.js
+* HTML-CSS
