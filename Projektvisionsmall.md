@@ -5,6 +5,8 @@ Hur skapas en applikation som hanterar kunder och presenterar deras statistik ef
 
 # Användar/mål-grupper
 
+Kunder till Effekt Reklambyrå.
+
 # Marknad
 
 # Liknande system
