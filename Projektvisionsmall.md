@@ -14,7 +14,9 @@ Företag som vill ha en sammanställning om deras aktivitet på sociala medier.
 # Liknande system
 
 * [Alternion](http://www.alternion.com/)
+Alternoin är ett liknande system för att övervaka och hantera konton på sociala medier.
 * [Netvibes](https://www.netvibes.com/en)
+Netvibes hjälper till med att presentera ett dashboard som är mer varumärkesspecifikt och kan fokusera på att visa specifika rubriker med information ifrån sociala medier.
 
 # Baskrav
 
