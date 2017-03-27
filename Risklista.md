@@ -1,5 +1,5 @@
 
-## Topp 5 risker  
+# Topp 5 risker  
 |ID|Namn|Beskrivning|Sannolikhet|Konsekvens|Prioritet|
 |--|----|-----------|-----------|----------|---------|
 |R3.3|Felaktig tidsuppskattning.|Något tar längre tid än väntat/planerat.|4|3|12|
@@ -8,7 +8,7 @@
 |R2.2|Kommunikation i projektteam.|Kommunikation online kan brista, och vissa saker kan glömmas att tas upp under möten.|3|3|9|| 
 |R1.1|Otydliga krav.|Kunden ger otydliga/odefinierade krav eller förväntningar.|2|4|8|  
 
-## Scope & Krav  
+# Scope & Krav  
 
 ### R1.1 - Otydliga krav
 - **Beskrivning:** Kunden ger otydliga/odefinierade krav eller förväntningar.  
@@ -31,7 +31,7 @@
 - **Prioritet:** 8
 - **Strategi:** 
 
-## Kommunikation  
+# Kommunikation  
 
 ### R2.1 - Kommunikation till kund
 - **Beskrivning:** Kunden får inte reda på projektets utveckling.  
@@ -47,7 +47,7 @@
 - **Prioritet:** 9
 - **Strategi:**   
 
-## Resurser & Team  
+# Resurser & Team  
 
 ### R3.1 - Otillgänglighet
 - **Beskrivning:** Någon i projektteamet blir upptagen, sjuk etc.  
