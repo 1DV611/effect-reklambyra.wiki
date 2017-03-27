@@ -9,7 +9,7 @@ Förtag som är kunder till Effekt Reklambyrå som är aktiva på sociala medier
 
 # Marknad
 
-Företag som vill ha en sammanställning om deras aktivitet på social medier.
+Företag som vill ha en sammanställning om deras aktivitet på sociala medier.
 
 # Liknande system
 
