@@ -13,6 +13,9 @@ Företag som vill ha en sammanställning om deras aktivitet på sociala medier.
 
 # Liknande system
 
+* [Alternion](http://www.alternion.com/)
+* [Netvibes](https://www.netvibes.com/en)
+
 # Baskrav
 
 # Tekniker
