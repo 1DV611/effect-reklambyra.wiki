@@ -5,7 +5,7 @@ Hur skapas en applikation som hanterar kunder och presenterar deras statistik if
 
 # Användar/mål-grupper
 
-Förtag som är kunder till Effekt Reklambyrå som är aktiva på sociala medier.
+Företag som är kunder till Effekt Reklambyrå som är aktiva på sociala medier.
 
 # Marknad
 
