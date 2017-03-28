@@ -26,7 +26,6 @@ Netvibes hjälper till med att presentera ett dashboard som är mer varumärkess
 
 # Tekniker
 
-* PHP
 * JavaScript (ECMAScript 5)
 * Node.js
 * HTML-CSS
