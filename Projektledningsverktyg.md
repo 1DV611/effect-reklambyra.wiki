@@ -6,5 +6,5 @@
 
 * ## [Information från kund - Google Drive](https://drive.google.com/drive/folders/0Bx-IzqAzLZAec2MwUDhOWlAwYjA)
 
-* ## [Applikationsmockup - Meri, Google Drive](https://drive.google.com/file/d/0Bx-IzqAzLZAeamFHMkIzRURzYzQ/view)
+* ## [Applikationsmockup - Meri, Google Drive](https://drive.google.com/open?id=0Bx-IzqAzLZAedHdZcDFiS1dXYXc)
 
