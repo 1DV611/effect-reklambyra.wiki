@@ -1,4 +1,4 @@
-[Mötesrum - Google Hangouts](https://hangouts.google.com/hangouts/_/student.lnu.se/effectreklambyra)
+[Gruppmötesrum - Google Hangouts](https://hangouts.google.com/hangouts/_/student.lnu.se/effectreklambyra)
 
 [Tidrapportering - Toggl](https://toggl.com/)
 
