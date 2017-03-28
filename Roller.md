@@ -1,4 +1,3 @@
-# Roller
 * Projektledare: Tobias
 * Testansvarig: Peter
 * Tekniskt-ansvarig: Rasmus
