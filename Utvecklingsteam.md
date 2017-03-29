@@ -1,10 +1,10 @@
-Testning: 
+### Testning: 
 * Peter
 
-Front-end & TDD:
+### Front-end & TDD:
 * Meri
 * Tobias
 
-Back-end & TDD:
+### Back-end & TDD:
 * Lars
 * Rasmus
