@@ -9,18 +9,24 @@
 #### 5. [Underhåll](#underhåll)
 #### 6. [Dokumentation](#dokumentation)
 #### 7. [Leveransvillkor](#leveransvillkor)
+#### 8. [Bilagor](#bilagor)
+* #### 8.1. [Bilaga 1](#bilaga-1)
+
 
 ***
 
 ### Inledning
-### Bakgrund
-### Organisation
+#### Bakgrund
+#### Organisation
 ### Funktionsspecifikation
-### Funktionella krav
-### Icke-funktionella krav
+#### Funktionella krav
+#### Icke-funktionella krav
 ### Användarvänlighet
 ### Kapacitet
 ### Underhåll
 ### Tillgänglighet
 ### Dokumentation
 ### Leveransvillkor
+### Bilagor
+#### Bilaga 1
+
