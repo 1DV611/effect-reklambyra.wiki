@@ -17,6 +17,8 @@ Marknaden är främst företag som vill ha en sammanställning om deras aktivite
 Alternoin är ett liknande system för att övervaka och hantera konton på sociala medier.
 * [Netvibes](https://www.netvibes.com/en)
 Netvibes hjälper till med att presentera ett dashboard som är mer varumärkesspecifikt och kan fokusera på att visa specifika rubriker med information ifrån sociala medier.
+* [Quintly](https://www.quintly.com/)
+Verktyg för att samla statistik för konton på sociala medier, presentera statistik i rapporter och jämföra med trender i liknande brancher. 
 
 # Baskrav
 
