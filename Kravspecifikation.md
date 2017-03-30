@@ -1,4 +1,4 @@
-#### 1. [Inledning](#Inledning)
+#### 1. [Inledning](#inledning)
 * #### 1.1. [Bakgrund](#bakgrund)
 * #### 1.2. [Organisation](#organisation)
 #### 2. [Funktionsspecifikation](#funktionsspecifikation)
