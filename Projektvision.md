@@ -19,6 +19,7 @@ Alternoin är ett liknande system för att övervaka och hantera konton på soci
 Netvibes hjälper till med att presentera ett dashboard som är mer varumärkesspecifikt och kan fokusera på att visa specifika rubriker med information ifrån sociala medier.
 * [Quintly](https://www.quintly.com/)
 Verktyg för att samla statistik för konton på sociala medier, presentera statistik i rapporter och jämföra med trender i liknande brancher. 
+* [Cyfe](http://www.cyfe.com/)
 
 # Baskrav
 
