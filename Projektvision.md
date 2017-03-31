@@ -1,7 +1,7 @@
 # Bakgrund och problembeskrivning
 [Effect Reklambyrå AB](http://effectreklam.se/) (ER) hämtar varje månad ut statistik manuellt från sociala medier (exempelvis [Facebook](https://sv-se.facebook.com/), [Instagram](https://www.instagram.com/), [Pinterest](https://www.pinterest.se/) m.fl.),  analysverktyg (exempelvis [Tynt](https://sv.wordpress.org/plugins/tynt-insight-for-wordpress/), [Google Analytics](https://analytics.google.com/) m.fl.) och analyser från annonseringstjänster som [Google Adwords](http://www.google.se/adwords/) för sina kunders räkning. Statistiken sammanställs därefter manuellt i en rapport av ER som även inkluderar rekommendationer och tips till förbättringar av kundernas sociala närvaro (se exempel i [bilaga 1](#bilaga-1)).
 
-ER vill effektivisera processen genom att låta bygga en applikation som automatiserar det idag manuella arbetet att inhämta information från ovan nämnda tjänster och som även erbjuder funktioner för presentation och möjlighet att spara presentationen.
+ER vill effektivisera processen genom att låta bygga en applikation som automatiserar det idag manuella arbetet att inhämta statistik från ovan nämnda tjänster och som även erbjuder funktioner för presentation och möjlighet att spara presentationen.
 
 # Användar-/målgrupper
 ER och kunder till ER är applikationens målgrupp.<br>
@@ -34,3 +34,14 @@ Applikationen ska...
 * JavaScript (ECMAScript 5)
 * NodeJS
 * HTML5/CSS3
+
+
+
+____________________
+Signatur
+
+____________________
+Namnförtydligande
+
+
+#Bilaga 1
