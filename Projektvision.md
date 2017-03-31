@@ -1,18 +1,15 @@
 # Bakgrund och problembeskrivning
-Varje månad hämtar Effekt Reklambyrå ut statistik manuellt ifrån sociala medier för sina kunders räkning. Denna statistik presenteras sedan i form av en rapport till kund. Effekt Reklambyrå hoppas på att effektivisera processen med hjälp av en applikation. Denna applikation har behov att kunna hantera kunder och gärna presentera rapporten på ett grafiskt tilltalande sätt till kund och gärna även kunna sparas som en PDF.
+[Effect Reklambyrå AB](http://effectreklam.se/) (ER) hämtar varje månad ut statistik manuellt från sociala medier (exempelvis [Facebook](https://sv-se.facebook.com/), [Instagram](https://www.instagram.com/), [Pinterest](https://www.pinterest.se/) m.fl.),  analysverktyg (exempelvis [Tynt](https://sv.wordpress.org/plugins/tynt-insight-for-wordpress/), [Google Analytics](https://analytics.google.com/) m.fl.) och analyser från annonseringstjänster som [Google Adwords](http://www.google.se/adwords/) för sina kunders räkning. Statistiken sammanställs därefter manuellt i en rapport av ER som även inkluderar rekommendationer och tips till förbättringar av kundernas sociala närvaro (se exempel i [bilaga 1](#bilaga-1)).
 
-Hur skapas en applikation som hanterar kunder och presenterar deras statistik ifrån sociala medier effektivt?
+ER vill effektivisera processen genom att låta bygga en applikation som automatiserar det idag manuella arbetet att inhämta information från ovan nämnda tjänster och som även erbjuder funktioner för presentation och möjlighet att spara presentationen.
 
-# Användar/mål-grupper
-
-Företag som är kunder till Effect Reklambyrå och som är aktiva på sociala medier.
+# Användar-/målgrupper
+ER och kunder till ER är applikationens målgrupp. 
 
 # Marknad
-
-Marknaden är främst företag som vill ha en sammanställning om deras aktivitet på sociala medier.
+Den nuvarande marknaden är företag som använder ERs analystjänst för sammanställning av aktiviteter på sociala medier, annons- och analystjänster på nätet. Genom effektivisering av analyssammanställning kan ER få mer tid till andra uppgifter. 
 
 # Liknande system
-
 * [Alternion](http://www.alternion.com/)
 Alternoin är ett liknande system för att övervaka och hantera konton på sociala medier.
 * [Netvibes](https://www.netvibes.com/en)
@@ -22,13 +19,13 @@ Verktyg för att samla statistik för konton på sociala medier, presentera stat
 * [Cyfe](http://www.cyfe.com/)
 
 # Baskrav
-
-* BK 1: Hantera kunder och kunders data ifrån sociala medier.
-* BK 2: Presentera informationen från sociala medier genom en sammanställning på ett grafiskt tilltalande sätt som en rapport.
-* BK 3: Kunna spara ned rapporten på något sätt (PDF).
+Applikationen ska...
+* 1. ..hämta data ifrån kunders konton på sociala medier, annons- och analystjänster.
+* 2. ...presentera informationen från sociala medier genom en sammanställning på ett grafiskt tilltalande sätt - motsvarande den rapport som idag används (se exempel i [bilaga 1](#bilaga-1)).
+* 3. ... erbjuda möjligheten att spara ner rapporter till PDF.
+* 4. ...hantera användarkonton med två typer av användarroller - administratör/kund.
 
 # Tekniker
-
 * JavaScript (ECMAScript 5)
-* Node.js
-* HTML-CSS
+* NodeJS
+* HTML5/CSS3
