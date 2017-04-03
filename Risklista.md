@@ -22,7 +22,7 @@
 - **Sannolikhet:** 2
 - **Konsekvens:** 3
 - **Prioritet:** 6
-- **Strategi:** Det kan vara bra att börja göra basfunktionaliteten, eftersom de inte kan ändra den så mycket. Ha regelbunden kontakt med kunden och visa vad vi gjort eller planerar att göra så att dem kan säga till så tidigt som möjligt.
+- **Strategi:** Det kan vara bra att börja göra basfunktionaliteten, eftersom den inte kommer att ändras så mycket. Ha regelbunden kontakt med kunden och visa vad vi gjort eller planerar att göra så att dem kan säga till så tidigt som möjligt.
 
 ### R1.3 - Fel kravprioritet
 - **Beskrivning:** Kravprioriteten kan vara felaktig, vilket gör att timmar läggs på något onödigt istället för något viktigare.  
