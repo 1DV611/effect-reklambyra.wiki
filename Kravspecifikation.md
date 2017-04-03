@@ -2,31 +2,85 @@
 * #### 1.1. [Bakgrund](#bakgrund)
 #### 2. [Funktionsspecifikation](#funktionsspecifikation)
 * #### 2.1. [Funktionella krav](#funktionella-krav)
+  * #### 2.1.1. [Inloggning](#inloggning)
+  * #### 2.1.2. [Användarkonto](#användarkonto)
+  * #### 2.1.3. [Rapport](#rapport)
+  * #### 2.1.4. [Roller och behörighet](#roller-och-behörighet)
 * #### 2.2. [Icke-funktionella krav](#icke-funktionella-krav)
-#### 3. [Användarvänlighet](#användarvänlighet)
-#### 4. [Kapacitet](#kapacitet)
-#### 5. [Underhåll](#underhåll)
-#### 6. [Dokumentation](#dokumentation)
-#### 7. [Leveransvillkor](#leveransvillkor)
-#### 8. [Bilagor](#bilagor)
-* #### 8.1. [Bilaga 1](#bilaga-1)
+  * #### 2.2.1. [Användarvänlighet](#användarvänlighet)
+  * #### 2.2.2. [Kapacitet](#kapacitet)
+  * #### 2.2.3. [Underhåll](#underhåll)
+#### 3. [Dokumentation](#dokumentation)
+#### 4. [Leveransvillkor](#leveransvillkor)
+#### 5. [Bilagor](#bilagor)
+* #### 5.1. [Bilaga 1](#bilaga-1)
 
 
 ***
 
 ### Inledning
-#### Bakgrund
+#### **Bakgrund**
 [Effect Reklambyrå AB](http://effectreklam.se/) (ER) hämtar varje månad ut statistik manuellt från sociala medier (exempelvis [Facebook](https://sv-se.facebook.com/), [Instagram](https://www.instagram.com/), [Pinterest](https://www.pinterest.se/) m.fl.),  analysverktyg (exempelvis [Tynt](https://sv.wordpress.org/plugins/tynt-insight-for-wordpress/), [Google Analytics](https://analytics.google.com/) m.fl.) och analyser från annonseringstjänster som [Google Adwords](http://www.google.se/adwords/) för sina kunders räkning. Statistiken sammanställs därefter manuellt i en rapport av ER som även inkluderar rekommendationer och tips till förbättringar av kundernas sociala närvaro (se exempel i [bilaga 1](#bilaga-1)).
 
 ER vill effektivisera processen genom att låta bygga en applikation som automatiserar det idag manuella arbetet att inhämta information från ovan nämnda tjänster och som även erbjuder funktioner för presentation och möjlighet att spara presentationen.
 
 ### Funktionsspecifikation
-#### Funktionella krav
-#### Icke-funktionella krav
-### Användarvänlighet
-### Kapacitet
-### Underhåll
-### Tillgänglighet
+#### **Funktionella krav**
+
+#### _Inloggning_
+Användaren ska autentiseras (identifieras) genom användarnamn och lösenord och om uppgifterna överensstämmer auktoriseras (tilldelas rättigheter) användaren till funktioner och information beroende på användarroll (se [Roller & behörighet](#roller-och-behörighet)).
+
+#### _Användarkonto_
+Användaren ska kunna skapa, uppdatera och ta bort användarkonton och även aktivera/inaktivera kopplingar till följande sociala medier och analysverktyg:
+
+* Adwords
+* Facebook
+* Youtube
+* Tynt
+* Addthis
+* Twitter
+* Analytics
+* LinkedIn
+* Moz
+
+#### _Rapport_
+Användaren ska kunna skapa och ta bort en rapport innehållande alla eller utvalda konton som är aktiverade för kontot (se [Användarkonto](#användarkonto). 
+
+Användaren ska även kunna välja mellan vad som ska visas i rapporten av följande:
+
+* Adwords: Klick, CPC, Visningar
+* Facebook: Gilla
+* Youtube: Visningar
+* Tynt: Kopierat innehåll
+* Addthis: Klick
+* Twitter: Följare
+* Analytics: Visningar, Unika visningar, 4 starkaste ingångskanalerna, 4 mest besökta sidorna, Genomsnittlig tid på sidan, Genomsnittligt antal besökta sidor
+* LinkedIn: Följare, Interaktioner
+* Moz: Keywords position (de 10 bästa)
+
+#### _Roller och behörighet_
+||**Administratör**|**Kund**|
+|-|-|-|
+|**Användarkonto**|||
+|Logga in|x|x|
+|Skapa konto|x||
+|Tilldela användarroll|x||
+|Aktivera koppling till sociala medier|x||
+|Uppdatera kontoinformation|x||
+|Radera konto|x||
+|Skapa nytt lösenord|x|x|
+|**Rapport**|||
+|Skapa rapport|x||
+|Förhandsgranska rapport|x||
+|Ta bort rapport|x||
+|Se rapporthistorik|x|x|
+|Hämta rapport|x|x|
+
+#### **Icke-funktionella krav**
+#### _Användarvänlighet_
+#### _Kapacitet_
+#### _Underhåll_
+#### _Tillgänglighet_
 ### Dokumentation
 ### Leveransvillkor
 ### Bilagor
