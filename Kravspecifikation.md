@@ -10,12 +10,9 @@
   * #### 2.2.1. [Användarvänlighet](#användarvänlighet)
   * #### 2.2.2. [Kompatibilitet](#kompatibilitet)
   * #### 2.2.3. [Kapacitet](#kapacitet)
-  * #### 2.2.4. [Underhåll](#underhåll)
 #### 3. [Dokumentation](#dokumentation)
 #### 4. [Leveransvillkor](#leveransvillkor)
 #### 5. [Bilagor](#bilagor)
-* #### 5.1. [Bilaga 1](#bilaga-1)
-
 
 ***
 
@@ -98,14 +95,14 @@ Inget krav på bakåtkompatibilitet.
 
 #### _Kapacitet_
 
-#### _Underhåll_
+#### _Tillgänglighet_
+
+### Dokumentation
 ER ska enkelt kunna underhålla applikationen på egen hand och koden bör därför vara väl kommenterad och tydlig.
 
-#### _Tillgänglighet_
-### Dokumentation
 ### Leveransvillkor
-
+Applikationen ska levereras till ER senast v.23 (2017).
 
 ### Bilagor
-#### Bilaga 1
+
 
