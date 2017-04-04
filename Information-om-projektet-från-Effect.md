@@ -9,6 +9,10 @@ Därtill så kan du se att Martin skriver att om någon kunde leta upp honom på
 Hoppas det ger er något att börja testa kopplingar med!
 Hör av dig med ev. frågor eller om ni behöver något ytterligare från oss, så vi inte bromsar er utveckling."
 
+* Martin skriver (2017-04-04):
+"Byggaute blir nog bra tror jag. Grejen är ju med FB och LinkedIn där det alltid finns personliga inloggningar så om du säger åt någon av dem att följa mig och BU:s facebookkonto så kan jag ju lägga någon form av admin rättighet på dem.
+LinkedIn skall vi starta upp för ByggaUte."
+
 ***
 
 Erik skriver (2017-03-30):
