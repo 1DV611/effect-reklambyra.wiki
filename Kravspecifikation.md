@@ -98,8 +98,6 @@ Inget krav på bakåtkompatibilitet.
 
 #### _Kapacitet_
 
-#### _Tillgänglighet_
-
 ### Dokumentation
 ER ska enkelt kunna underhålla applikationen på egen hand och koden bör därför vara väl kommenterad och tydlig.
 
