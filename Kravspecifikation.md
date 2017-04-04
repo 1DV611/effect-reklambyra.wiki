@@ -20,7 +20,7 @@
 
 ### Inledning
 #### **Bakgrund**
-[Effect Reklambyrå AB](http://effectreklam.se/) (ER) hämtar varje månad ut statistik manuellt från sociala medier (exempelvis [Facebook](https://sv-se.facebook.com/), [Instagram](https://www.instagram.com/), [Pinterest](https://www.pinterest.se/) m.fl.),  analysverktyg (exempelvis [Tynt](https://sv.wordpress.org/plugins/tynt-insight-for-wordpress/), [Google Analytics](https://analytics.google.com/) m.fl.) och analyser från annonseringstjänster som [Google Adwords](http://www.google.se/adwords/) för sina kunders räkning. Statistiken sammanställs därefter manuellt i en rapport av ER som även inkluderar rekommendationer och tips till förbättringar av kundernas sociala närvaro (se exempel i [bilaga 1](#bilaga-1)).
+[Effect Reklambyrå AB](http://effectreklam.se/) (ER) hämtar varje månad ut statistik manuellt från sociala medier (exempelvis [Facebook](https://sv-se.facebook.com/), [Instagram](https://www.instagram.com/), [Pinterest](https://www.pinterest.se/) m.fl.),  analysverktyg (exempelvis [Tynt/33across](https://platform.33across.com/), [Google Analytics](https://analytics.google.com/) m.fl.) och analyser från annonseringstjänster som [Google Adwords](http://www.google.se/adwords/) för sina kunders räkning. Statistiken sammanställs därefter manuellt i en rapport av ER som även inkluderar rekommendationer och tips till förbättringar av kundernas sociala närvaro (se exempel i [bilaga 1](#bilaga-1)).
 
 ER vill effektivisera processen genom att låta bygga en applikation som automatiserar det idag manuella arbetet att inhämta information från ovan nämnda tjänster och som även erbjuder funktioner för presentation och möjlighet att spara presentationen.
 
@@ -33,15 +33,15 @@ Användaren ska autentiseras (identifieras) genom användarnamn och lösenord oc
 #### _Användarkonto_
 Användaren ska kunna skapa, uppdatera och ta bort användarkonton och även aktivera/inaktivera kopplingar till följande sociala medier och analysverktyg:
 
-* Adwords
-* Facebook
-* Youtube
-* Tynt
-* Addthis
-* Twitter
-* Analytics
-* LinkedIn
-* Moz
+* [Adwords](http://www.google.se/adwords/)
+* [Facebook](https://sv-se.facebook.com/)
+* [Youtube](https://www.youtube.com/)
+* [Tynt/33across](https://platform.33across.com/)
+* [Addthis](http://www.addthis.com/)
+* [Twitter](https://twitter.com/)
+* [Analytics](https://analytics.google.com/)
+* [LinkedIn](https://www.linkedin.com/)
+* [Moz](https://moz.com/)
 
 #### _Rapport_
 Användaren ska kunna skapa och ta bort en rapport innehållande alla eller utvalda konton som är aktiverade för kontot (se [Användarkonto](#användarkonto). 
@@ -51,7 +51,7 @@ Användaren ska även kunna välja mellan vad som ska visas i rapporten av följ
 * Adwords: Klick, CPC, Visningar
 * Facebook: Gilla
 * Youtube: Visningar
-* Tynt: Kopierat innehåll
+* Tynt/33across: Kopierat innehåll
 * Addthis: Klick
 * Twitter: Följare
 * Analytics: Visningar, Unika visningar, 4 starkaste ingångskanalerna, 4 mest besökta sidorna, Genomsnittlig tid på sidan, Genomsnittligt antal besökta sidor
@@ -68,7 +68,6 @@ Användaren ska även kunna välja mellan vad som ska visas i rapporten av följ
 |Aktivera koppling till sociala medier|x||
 |Uppdatera kontoinformation|x||
 |Radera konto|x||
-|Skapa nytt lösenord|x|x|
 |**Rapport**|||
 |Skapa rapport|x||
 |Förhandsgranska rapport|x||
