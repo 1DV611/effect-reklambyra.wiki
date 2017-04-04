@@ -74,6 +74,7 @@ Rapporten ska kunnas tas bort från den historiska vyn.
 |Radera konto|x||
 |**Rapport**|||
 |Skapa rapport|x||
+|Skriva rekommendationer/tips|x||
 |Förhandsgranska rapport|x||
 |Ta bort rapport|x||
 |Se rapporthistorik|x|x|
