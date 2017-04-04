@@ -44,4 +44,4 @@ Men vi vill ta med själva visionen för applikationen i dokumentet också.
 Bifogar också ett exempel på den statistik i rapportform som vi varje månad skapar till -varje- kund, och hoppas kunna automatisera. "
 
 [Länk till pdfer](https://drive.google.com/drive/folders/0Bx-IzqAzLZAec2MwUDhOWlAwYjA) <br>
-Ni har delats med er via era lnu-adresser.
+Har delats med er via era lnu-adresser.
