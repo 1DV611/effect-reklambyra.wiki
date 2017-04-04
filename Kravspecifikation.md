@@ -8,8 +8,9 @@
   * #### 2.1.4. [Roller och behörighet](#roller-och-behörighet)
 * #### 2.2. [Icke-funktionella krav](#icke-funktionella-krav)
   * #### 2.2.1. [Användarvänlighet](#användarvänlighet)
-  * #### 2.2.2. [Kapacitet](#kapacitet)
-  * #### 2.2.3. [Underhåll](#underhåll)
+  * #### 2.2.2. [Kompatibilitet](#kompatibilitet)
+  * #### 2.2.3. [Kapacitet](#kapacitet)
+  * #### 2.2.4. [Underhåll](#underhåll)
 #### 3. [Dokumentation](#dokumentation)
 #### 4. [Leveransvillkor](#leveransvillkor)
 #### 5. [Bilagor](#bilagor)
@@ -82,11 +83,29 @@ Rapporten ska kunnas tas bort från den historiska vyn.
 
 #### **Icke-funktionella krav**
 #### _Användarvänlighet_
+Applikationen ska vara tydlig och enkel för användaren att förstå. Menyn ska till exempel ha noga utvalda namn som gör att användaren enkelt kan navigera mellan funktioner. 
+
+Enklare hjälptexter ska finnas och lika så tydliga felmeddelanden. 
+
+Designen ska vara responsiv och ge en användarvänlig upplevelse i följande format:
+* 1280x800 px
+* 768x1024 px (iPad)
+* 360x640 px (Galaxy S5)
+
+#### _Kompatibilitet_
+Ska vara kompatibel med de senaste versionerna av Chrome, IE/Edge, Firefox, Safari och Opera.
+Inget krav på bakåtkompatibilitet.
+
 #### _Kapacitet_
+
 #### _Underhåll_
+ER ska enkelt kunna underhålla applikationen på egen hand och koden bör därför vara väl kommenterad och tydlig.
+
 #### _Tillgänglighet_
 ### Dokumentation
 ### Leveransvillkor
+
+
 ### Bilagor
 #### Bilaga 1
 
