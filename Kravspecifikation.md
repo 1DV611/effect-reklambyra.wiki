@@ -44,7 +44,7 @@ Användaren ska kunna skapa, uppdatera och ta bort användarkonton och även akt
 * [Moz](https://moz.com/)
 
 #### _Rapport_
-Användaren ska kunna skapa och ta bort en rapport innehållande alla eller utvalda konton som är aktiverade för kontot (se [Användarkonto](#användarkonto). 
+Användaren ska kunna skapa och ta bort en rapport innehållande alla eller utvalda konton som är aktiverade för kontot (se [Användarkonto](#användarkonto)). 
 
 Användaren ska även kunna välja mellan vad som ska visas i rapporten av följande:
 
