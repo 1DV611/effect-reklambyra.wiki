@@ -1,3 +1,16 @@
+Erik skriver (2017-04-04):
+
+"Här kommer inloggningar till kontot för ByggaUte som exempel, för att ni ska kunna hitta lite live-data och se historik tillbaka i tiden vid behov.
+[Så här kommer uppgifter till Addthis, Google Analytics, Tynt, Youtube mm.](https://drive.google.com/open?id=0Bx-IzqAzLZAeb3lKUm9FQV8wTkZtbHJiYU9mUEk0RlJ0Z0ZJ
+) 
+
+Därtill så kan du se att Martin skriver att om någon kunde leta upp honom på Facebook & ByggaUte där så ska han kunna ge admin-rättigheter.
+
+Hoppas det ger er något att börja testa kopplingar med!
+Hör av dig med ev. frågor eller om ni behöver något ytterligare från oss, så vi inte bromsar er utveckling."
+
+***
+
 Erik skriver (2017-03-30):
 
 "Tack for mockup:en, jättebra förklarat och vi tycker ni satt hela grunden för projektet väl. 
