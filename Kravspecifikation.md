@@ -69,6 +69,7 @@ Rapporten ska kunnas tas bort från den historiska vyn.
 |Tilldela användarroll|x||
 |Aktivera koppling till sociala medier|x||
 |Uppdatera kontoinformation|x||
+|Söka efter användarkonto|x||
 |Radera konto|x||
 |**Rapport**|||
 |Skapa rapport|x||
@@ -80,14 +81,16 @@ Rapporten ska kunnas tas bort från den historiska vyn.
 
 #### **Icke-funktionella krav**
 #### _Användarvänlighet_
-Applikationen ska vara tydlig och enkel för användaren att förstå. Menyn ska till exempel ha noga utvalda namn som gör att användaren enkelt kan navigera mellan funktioner. 
+Applikationen ska vara tydlig och enkel för användaren att förstå. 
 
-Enklare hjälptexter ska finnas och lika så tydliga felmeddelanden. 
-
-Designen ska vara responsiv och ge en användarvänlig upplevelse i följande format:
-* 1280x800 px
-* 768x1024 px (iPad)
-* 360x640 px (Galaxy S5)
+* Menylänkar ska ha noga utvalda namn som gör att användaren intuitivt kan navigera mellan funktioner.  
+* Knappar/funktioner ska placeras konsekvent på samma ställe i applikationen.
+* Enklare hjälptexter/feedback/ledtext ska finnas och lika så tydliga felmeddelanden/statusinformation. 
+* Stora klickytor för enklare navigering.
+* Designen ska vara responsiv och ge en användarvänlig upplevelse i följande format:
+  * 1280x800 px
+  * 768x1024 px (iPad)
+  * 360x640 px (Galaxy S5)
 
 #### _Kompatibilitet_
 Ska vara kompatibel med de senaste versionerna av Chrome, IE/Edge, Firefox, Safari och Opera.
