@@ -44,7 +44,7 @@ Användaren ska kunna skapa, uppdatera och ta bort användarkonton och även akt
 * [Moz](https://moz.com/)
 
 #### _Rapport_
-Användaren ska kunna skapa och ta bort en rapport innehållande alla eller utvalda konton som är aktiverade för kontot (se [Användarkonto](#användarkonto)). 
+Användaren ska kunna skapa och ta bort en rapport innehållande alla eller utvalda konton för sociala medier som är aktiverade för kontot (se [Användarkonto](#användarkonto)). 
 
 Användaren ska även kunna välja mellan vad som ska visas i rapporten av följande:
 
@@ -57,6 +57,10 @@ Användaren ska även kunna välja mellan vad som ska visas i rapporten av följ
 * Analytics: Visningar, Unika visningar, 4 starkaste ingångskanalerna, 4 mest besökta sidorna, Genomsnittlig tid på sidan, Genomsnittligt antal besökta sidor
 * LinkedIn: Följare, Interaktioner
 * Moz: Keywords position (de 10 bästa)
+
+Rapporten ska kunna kompletteras med rekommendationer och tips.
+Rapporten ska kunna sparas som pdf och kunna visas i en historisk vy så att användaren kan hämta filen vid senare tillfälle.
+Rapporten ska kunnas tas bort från den historiska vyn. 
 
 #### _Roller och behörighet_
 ||**Administratör**|**Kund**|
