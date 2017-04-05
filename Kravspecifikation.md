@@ -9,7 +9,6 @@
 * #### 2.2. [Icke-funktionella krav](#icke-funktionella-krav)
   * #### 2.2.1. [Användarvänlighet](#användarvänlighet)
   * #### 2.2.2. [Kompatibilitet](#kompatibilitet)
-  * #### 2.2.3. [Kapacitet](#kapacitet)
 #### 3. [Dokumentation](#dokumentation)
 #### 4. [Leveransvillkor](#leveransvillkor)
 #### 5. [Bilagor](#bilagor)
@@ -95,8 +94,6 @@ Applikationen ska vara tydlig och enkel för användaren att förstå.
 #### _Kompatibilitet_
 Ska vara kompatibel med de senaste versionerna av Chrome, IE/Edge, Firefox, Safari och Opera.
 Inget krav på bakåtkompatibilitet.
-
-#### _Kapacitet_
 
 ### Dokumentation
 ER ska enkelt kunna underhålla applikationen på egen hand och koden bör därför vara väl kommenterad och tydlig.
