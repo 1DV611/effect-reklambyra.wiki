@@ -2,20 +2,21 @@
 ## Topp 5 risker  
 |ID|Namn|Beskrivning|Sannolikhet|Konsekvens|Prioritet|
 |--|----|-----------|-----------|----------|---------|
+|R3.7|Oåtkomlig data från APIer|Om det inte är möjligt att få ut viss data genom sidornas API.|3|4|12|
 |R3.3|Felaktig tidsuppskattning.|Något tar längre tid än väntat/planerat.|4|3|12|
 |R3.1|Otillgänglighet.|Någon i projektteamet blir upptagen, sjuk etc.|4|3|12|
 |R3.2|Lärningskurvor.|Bristande kunskap/erfarenhet kan göra att lärningskurvor uppstår, vilket tar upp tid från resurserna för att lära sig.|3|3|9|
-|R2.2|Kommunikation i projektteam.|Kommunikation online kan brista, och vissa saker kan glömmas att tas upp under möten.|3|3|9|| 
-|R1.1|Otydliga krav.|Kunden ger otydliga/odefinierade krav eller förväntningar.|2|4|8|  
+|R2.2|Kommunikation i projektteam.|Kommunikation online kan brista, och vissa saker kan glömmas att tas upp under möten.|3|3|9|   
 
 ## Scope & Krav  
 
 ### R1.1 - Otydliga krav
 - **Beskrivning:** Kunden ger otydliga/odefinierade krav eller förväntningar.  
-- **Sannolikhet:** 2
+- **Sannolikhet:** 1
 - **Konsekvens:** 4
-- **Prioritet:** 8
+- **Prioritet:** 4
 - **Strategi:** 
+- **Uppdatering iteration 2:** Vi har fått en kraven och dem verkar ganska tydliga. Sänker sannolikheten från 2 till 1.
 
 ### R1.2 - Kravändringar
 - **Beskrivning:** Kunden ändrar krav under projektets gång.  
@@ -72,10 +73,11 @@
 
 ### R3.4 - Tidsdokumentation
 - **Beskrivning:** Arbetstider dokumenteras inte på ett bra sätt, leder till att ingen vet hur länge man har jobbat.
-- **Sannolikhet:** 2
+- **Sannolikhet:** 1
 - **Konsekvens:** 3
-- **Prioritet:** 6
+- **Prioritet:** 3
 - **Strategi:** Varje person ansvarar för att dokumentera sina arbetstider, Toggl kommer användas för att få så transparent tidsdokumentering som möjligt.
+- **Uppdatering iteration 2:** Toggl används av samtliga så sannolikheten minskar från 2 till 1.
 
 ### R3.5 - Besluttagande
 - **Beskrivning:** Projektteamet kan inte enas om beslut om projektet
@@ -90,3 +92,10 @@
 - **Konsekvens:** 4
 - **Prioritet:** 4
 - **Strategi:** Alla ska signera ett konfliktkontrakt som beskriver varje persons ansvar för att avskräcka någon att bryta det.
+
+### R3.7 - Oåtkomlig data från APIer
+- **Beskrivning:** Om det inte är möjligt att få ut viss data genom sidornas API.
+- **Sannolikhet:** 3
+- **Konsekvens:** 4
+- **Prioritet:** 12
+- **Strategi:** Undersökningar måste göras om vad som behövs för att få ut datan från APIerna och om det ens är möjligt. Om det inte är möjligt måste alternativa lösningar hittas, som en länk till där datan finns så får användaren manuellt fylla i det eller liknande.
