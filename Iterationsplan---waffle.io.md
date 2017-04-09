@@ -1,0 +1,1 @@
+## [Iterationsplan - waffle.io](https://waffle.io/1DV611/effect-reklambyra)
