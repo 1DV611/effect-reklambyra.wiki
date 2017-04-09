@@ -2,11 +2,11 @@
 ## Topp 5 risker  
 |ID|Namn|Beskrivning|Sannolikhet|Konsekvens|Prioritet|
 |--|----|-----------|-----------|----------|---------|
-|R3.7|Oåtkomlig data från APIer|Om det inte är möjligt att få ut viss data genom sidornas API.|3|4|12|
 |R3.3|Felaktig tidsuppskattning.|Något tar längre tid än väntat/planerat.|4|3|12|
 |R3.1|Otillgänglighet.|Någon i projektteamet blir upptagen, sjuk etc.|4|3|12|
 |R3.2|Lärningskurvor.|Bristande kunskap/erfarenhet kan göra att lärningskurvor uppstår, vilket tar upp tid från resurserna för att lära sig.|3|3|9|
-|R2.2|Kommunikation i projektteam.|Kommunikation online kan brista, och vissa saker kan glömmas att tas upp under möten.|3|3|9|   
+|R2.2|Kommunikation i projektteam.|Kommunikation online kan brista, och vissa saker kan glömmas att tas upp under möten.|3|3|9|
+|R3.7|Oåtkomlig data från APIer|Om det inte är möjligt att få ut viss data genom sidornas API.|2|4|8|   
 
 ## Scope & Krav  
 
@@ -95,7 +95,7 @@
 
 ### R3.7 - Oåtkomlig data från APIer
 - **Beskrivning:** Om det inte är möjligt att få ut viss data genom sidornas API.
-- **Sannolikhet:** 3
+- **Sannolikhet:** 2
 - **Konsekvens:** 4
-- **Prioritet:** 12
+- **Prioritet:** 8
 - **Strategi:** Undersökningar måste göras om vad som behövs för att få ut datan från APIerna och om det ens är möjligt. Om det inte är möjligt måste alternativa lösningar hittas, som en länk till där datan finns så får användaren manuellt fylla i det eller liknande.
