@@ -1,4 +1,4 @@
-Stakeholders är administratörer och kunder, och de betecknas som användare.
+Intressenter är administratörer och kunder, och de betecknas som användare.
 
 Vi kommer försöka automatisera testningen så mycket som möjligt. Den kommer sedan användas för att vi ska försäkra oss om att vi inte introducerar regression bugs och öka tryggheten vid refactorering samt ligga till underlag för att rätt produkt levereras till kund.
 
