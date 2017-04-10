@@ -6,7 +6,7 @@ Vi kan tänka på lösningen som bestående av fem delar:
     * Handlebars
     * Express.js
     * Chart.js
-    * HTML-CSS
+    * HTML5/CSS3
     * Bootstrap
 * Servern
     * Javascript (ECMAScript 5)
