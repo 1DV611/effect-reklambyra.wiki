@@ -1,7 +1,7 @@
 
 Vi kan tänka på lösningen som bestående av fem delar:
 * Klienten
-    * Javascript
+    * Javascript (ECMAScript 5)
     * Nodejs
     * Handlebars
     * Express.js
@@ -9,7 +9,7 @@ Vi kan tänka på lösningen som bestående av fem delar:
     * HTML-CSS
     * Bootstrap
 * Servern
-    * Javascript
+    * Javascript (ECMAScript 5)
     * Nodejs
     * Handlebars
     * Express.js
