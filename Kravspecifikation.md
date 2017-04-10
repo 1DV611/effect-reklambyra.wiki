@@ -97,7 +97,7 @@ Ska vara kompatibel med de senaste versionerna av Chrome, IE/Edge, Firefox, Safa
 Inget krav på bakåtkompatibilitet.
 
 #### _Stil_
-ER har inga krav på att särskild stilmall.
+ER har inga krav på att särskild stilmall används.
 
 ### Dokumentation
 ER ska enkelt kunna underhålla applikationen på egen hand och koden bör därför vara väl kommenterad och tydlig.
