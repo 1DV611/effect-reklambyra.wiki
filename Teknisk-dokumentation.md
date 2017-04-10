@@ -39,3 +39,5 @@ Utvecklings- och underhållskommando:
 * `npm run` lint presenterar lint-brister
 * `npm test` kör testerna
 * `npm start` kör igång servern
+
+Vi använder https://github.com/airbnb/javascript som javascript style guide.
