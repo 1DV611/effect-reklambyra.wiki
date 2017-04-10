@@ -99,3 +99,4 @@
 - **Konsekvens:** 4
 - **Prioritet:** 8
 - **Strategi:** Undersökningar måste göras om vad som behövs för att få ut datan från APIerna och om det ens är möjligt. Om det inte är möjligt måste alternativa lösningar hittas, som en länk till där datan finns så får användaren manuellt fylla i det eller liknande.
+- **Uppdatering iteration 3:** Har gjort undersökningar på APIerna och det verkar vara bra stöd för i stort sett alla. Sänker sannolikheten 3, till 2.
