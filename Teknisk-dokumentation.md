@@ -5,6 +5,7 @@ Vi kan tänka på lösningen som bestående av fem delar:
     * Nodejs
     * Handlebars
     * Express.js
+    * Chart.js
 * Servern
     * Javascript
     * Nodejs
