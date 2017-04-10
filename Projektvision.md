@@ -24,11 +24,8 @@ Verktyg för att bl a samla in statistik från konton på sociala medier, presen
 * [Talkwalker](https://www.talkwalker.com/social-media-analytics-search) Verktyg för att bl a samla in statistik från konton på sociala medier, presenterar statistik i rapporter och jämföra med trender i liknande brancher. Rekommendationer och tips ges för att stärka varumärket.
 
 # Baskrav
-Applikationen ska...
-* ...hämta data ifrån kunders konton på sociala medier, annons- och analystjänster.
-* ...presentera informationen från sociala medier genom en sammanställning på ett grafiskt tilltalande sätt - motsvarande den rapport som idag används (se exempel i [bilaga 1](#bilaga-1)).
-* ... erbjuda möjligheten att spara ner rapporter till PDF.
-* ...hantera användarkonton med två typer av användarroller - administratör/kund.
+1. Applikationen ska hämta data ifrån kunders konton på sociala medier, annons- och analystjänster och erbjuda möjligheten att spara ner rapporter till PDF.
+2. presentera informationen från sociala medier genom en sammanställning på ett grafiskt tilltalande sätt - motsvarande den rapport som idag används (se exempel i [bilaga 1](https://drive.google.com/open?id=0Bx-IzqAzLZAeLU8xRzBsOTZ3TnBLa2ExUy1QRzVEWm1OVGtR)).
 
 # Tekniker
 * JavaScript (ECMAScript 5)
