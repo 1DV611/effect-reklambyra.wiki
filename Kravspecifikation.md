@@ -25,6 +25,25 @@ ER vill effektivisera processen genom att låta bygga en applikation som automat
 ### Funktionsspecifikation
 #### **Funktionella krav**
 
+||[Baskrav](https://github.com/1DV611/effect-reklambyra/wiki/Projektvision)|ID|
+|-|-|-|
+|[**Inloggning**](#inloggning)|||
+|Logga in|1|1|
+|[**Användarkonto**](#användarkonto)|||
+|Skapa konto|1|2|
+|Tilldela användarroll|1|3|
+|Aktivera koppling till sociala medier|1|4|
+|Uppdatera kontoinformation|1|5|
+|Söka efter användarkonto|1|6|
+|Radera konto|1|7|
+|[**Rapport**](#rapport)|||
+|Skapa rapport|2|8|
+|Skriva rekommendationer/tips|2|9|
+|Förhandsgranska rapport|2|10|
+|Ta bort rapport|2|11|
+|Se rapporthistorik|2|12|
+|Hämta rapport|2|13| 
+
 #### _Inloggning_
 Användaren ska autentiseras (identifieras) genom användarnamn och lösenord och om uppgifterna överensstämmer auktoriseras (tilldelas rättigheter) användaren till funktioner och information beroende på användarroll (se [Roller & behörighet](#roller-och-behörighet)).
 
@@ -58,13 +77,14 @@ Användaren ska även kunna välja mellan vad som ska visas i rapporten av följ
 
 Rapporten ska kunna kompletteras med rekommendationer och tips.
 Rapporten ska kunna sparas som pdf och kunna visas i en historisk vy så att användaren kan hämta filen vid senare tillfälle.
-Rapporten ska kunnas tas bort från den historiska vyn. 
+Rapporten ska kunnas tas bort från den historiska vyn.
 
 #### _Roller och behörighet_
 ||**Administratör**|**Kund**|
 |-|-|-|
-|**Användarkonto**|||
+|**Inloggning**|||
 |Logga in|x|x|
+|**Användarkonto**|||
 |Skapa konto|x||
 |Tilldela användarroll|x||
 |Aktivera koppling till sociala medier|x||
@@ -78,6 +98,7 @@ Rapporten ska kunnas tas bort från den historiska vyn.
 |Ta bort rapport|x||
 |Se rapporthistorik|x|x|
 |Hämta rapport|x|x|
+
 
 #### **Icke-funktionella krav**
 #### _Användarvänlighet_
