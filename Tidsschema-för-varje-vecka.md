@@ -20,7 +20,7 @@ Ons: 10:00-16:00
 
 ---
 
-Varje medlem ansvarar för att [rapportera arbetade timmar](https://github.com/1DV611/effect-reklambyra/wiki/Tidsrapporter).
+Varje medlem ansvarar för att rapportera sina arbetade timmar ([läs mer](https://github.com/1DV611/effect-reklambyra/wiki/Tidsrapporter)).
 
 
 
