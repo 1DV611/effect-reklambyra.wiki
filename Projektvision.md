@@ -25,7 +25,7 @@ Verktyg för att bl a samla in statistik från konton på sociala medier, presen
 
 # Baskrav
 1. Applikationen ska hämta data ifrån kunders konton på sociala medier, annons- och analystjänster och erbjuda möjligheten att spara ner rapporter till PDF.
-2. presentera informationen från sociala medier genom en sammanställning på ett grafiskt tilltalande sätt - motsvarande den rapport som idag används (se exempel i [bilaga 1](https://drive.google.com/open?id=0Bx-IzqAzLZAeLU8xRzBsOTZ3TnBLa2ExUy1QRzVEWm1OVGtR)).
+2. Applikationen ska presentera informationen från sociala medier genom en sammanställning på ett grafiskt tilltalande sätt - motsvarande den rapport som idag används (se exempel i [bilaga 1](https://drive.google.com/open?id=0Bx-IzqAzLZAeLU8xRzBsOTZ3TnBLa2ExUy1QRzVEWm1OVGtR)).
 
 # Tekniker
 * JavaScript (ECMAScript 5)
