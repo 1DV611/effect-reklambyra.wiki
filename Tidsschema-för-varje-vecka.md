@@ -1,7 +1,7 @@
 ## Varje vecka(Iteration) ska 20 timmar uppnås av varje gruppmedlem. 
 
 ### Tider 
-*(Tanken är att alla gruppmedlemmmar ska närvara på de utsatta tiderna så vi får ett bra sammarbete och kan man inte närvara så har man ett personligt ansvar att ta igen tiden.)*
+*(Tanken är att alla gruppmedlemmar ska närvara på de utsatta tiderna så vi får ett bra sammarbete och kan man inte närvara så har man ett personligt ansvar att ta igen tiden.)*
 
 #### Börjar alltid kl 10:00 i Google-hangout (https://hangouts.google.com/hangouts/_/student.lnu.se/effectreklambyra).
 
@@ -17,6 +17,10 @@ Ons: 10:00-16:00
 
 #### Övrigt:
 2 timmar flexibelt att lägga upp själv som man känner för varje vecka.
+
+---
+
+Varje medlem ansvarar för att [rapportera arbetade timmar](https://github.com/1DV611/effect-reklambyra/wiki/Tidsrapporter).
 
 
 
