@@ -1,5 +1,7 @@
 Tidsrapporter (pdf) innehåller först en sammanfattning av arbetade timmar per gruppmedlem och iteration följt av en detaljerad presentation av arbetsuppgifter. 
 
+**Viktigt! Ange etiketten "Project Effect" i Toggl och namnge aktiviteten enligt följande mönster: _"Beskrivande text (Baskrav 1, Id 4)"_ på så vis kan vi få ut en rapport som innehåller frasen Baskrav 1, Id 4 alt enbart aktiviteter efter baskrav eller id. Vilket ger ökad spårbarhet.**
+
 Varje måndag innan morgonmötet (10.00) sammanställer Meri tidsrapporten för föregående iteration samt en uppdaterad summering.
 
 [Utdrag från kurshemsidan](https://coursepress.lnu.se/kurs/mjukvaruutvecklingsprojekt-i-grupp/projektet/dokumentation/):
