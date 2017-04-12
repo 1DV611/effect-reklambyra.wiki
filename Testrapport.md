@@ -1,4 +1,4 @@
-#### w15 (Iteration 3, Elaboration)
+#### w16 (Iteration 4, Elaboration)
 * Datum:
 * Version:
 * Testkommando:
@@ -6,6 +6,17 @@
 
 * Kommentar:
 
+#### w15 (Iteration 3, Elaboration)
+* Datum: 2017-04-12
+* Version: f1d6e96f9706d5eaa3f57ce10844ce570c61a699
+* Testkommando: `npm test` på Windows med geckodriver0_11.exe och `npm test` i Debian med geckodriver_0_11
+* Röda test:
+    * first page should have the same title as effectreklam.se
+        * expected 'Effekt Reklambyrå AB' to equal 'Effect Reklambyrå'
+
+* Kommentar:
+Samma felande test som förra iterationen. Det kommer göras något åt detta i nästa iteration; antingen ändra rubriken eller ta bort testen. Skillnaden från förra veckan är att vi nu har 5 test som går igenom. Vi kollar så man kan logga in som administratör, att en felaktig inloggning ger feedback samt några test att man blir redirectad tillbaka till /login om man som icke inloggad försöker komma åt URL:er som är för inloggade.
+Testingen sker i nuläget efter att kod skrivits, vilket ändå känns helt ok, och det är troligtvis bara testansvarig som kör testerna hittills.
 
 #### w14 (Iteration 2, Inception)
 * Datum: 2017-04-10
@@ -16,6 +27,6 @@
         * expected 'Effekt Reklambyrå AB' to equal 'Effect Reklambyrå'
 
 * Kommentar:
-Det finns än så länge bara ett test och det är inte mer än ett förslag från Peter att vi använder samma title som används på effectreklam.se. Se det som ett test av test.
+Det finns än så länge bara ett test och det är inte mer än ett förslag från testansvarig att vi använder samma title som används på effectreklam.se. Se det som ett test av test.
 Infrastrukturen är uppe så det är möjligt att fylla på med fler test.
 En nuvarande brist är att man får gå in i run_tests.sh och peka om vilken webdriver-binär man vill använda beroende på vilket OS man kör testen i (#58).
