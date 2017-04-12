@@ -9,8 +9,9 @@ Huvuddelarna som användarna är intresserade av är att man kan logga in och at
 | ID | Krav-id | Beskrivning |
 | - | - | - |
 | 1 | 1 | Administratör kan logga in |
-| 2 | 1 | Administratör kan ej logga in med fel lösenord
-| 3 | 1 | Endast /login är tillgängligt för ej inloggade
+| 2 | 1 | Administratör kan ej logga in med fel inloggningsuppgifter
+| 3 | 1 | Redirect till /login när ej inloggad försöker komma åt url för inloggade
+| 4 | 1 | Endast /login är tillgängligt för ej inloggade
 
 * Administratör kan skapa rapport
 * Administratör kan förhandsgranska rapport
