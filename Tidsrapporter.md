@@ -1,6 +1,9 @@
 Tidsrapporter (pdf) innehåller först en sammanfattning av arbetade timmar per gruppmedlem och iteration följt av en detaljerad presentation av arbetsuppgifter. 
 
-**Viktigt! Ange etiketten "Project Effect" i Toggl och namnge aktiviteten enligt följande mönster: _"Beskrivande text (Baskrav 1, Id 4)"_ på så vis kan vi få ut en rapport som innehåller frasen Baskrav 1, Id 4 alt enbart aktiviteter efter baskrav eller id. Vilket ger ökad spårbarhet.**
+**Viktigt! Ange etiketten "Project Effect" i Toggl och namnge aktiviteten enligt följande mönster: _"Beskrivande text (Baskrav 1, Id 4)"_ på så vis kan vi få ut en rapport som innehåller frasen Baskrav 1, Id 4 alternativt enbart Baskrav 1 eller Id 4. Vilket innebär att vi skapar ökad spårbarhet.**
+
+* [Baskrav](https://github.com/1DV611/effect-reklambyra/wiki/Projektvision)
+* [Id](https://github.com/1DV611/effect-reklambyra/wiki/Kravspecifikation)
 
 Varje måndag innan morgonmötet (10.00) sammanställer Meri tidsrapporten för föregående iteration samt en uppdaterad summering.
 
