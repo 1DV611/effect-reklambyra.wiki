@@ -4,12 +4,16 @@ Vi kommer försöka automatisera testningen så mycket som möjligt. Den kommer 
 
 Av de krav som handlar om kontohantering kommer de bli svåra att testa eftersom vi använder en extern tjänst för det. Vi har en end-to-end testlösning som tillåter det men det är ingen hög prioritet eftersom testen då handlar mer om att testa en extern tjänst än vår applikation.
 
-Huvuddelarna som användarna är intresserade av är att man kan logga in och att man han hantera rapporter. Dessa kommer testas med end-to-end-lösningen (utifrån webbläsaren som för övrigt kan köras headless m.h.a Xvfb). Relevanta test cases är:
-* Administratör kan logga in
-* Administratör kan ej logga in med fel lösenord
-* Endast /login är tillgängligt för ej inloggade
-* Inloggad administratör kan skapa rapport
-* Inloggad administratör kan förhandsgranska rapport
+Huvuddelarna som användarna är intresserade av är att man kan logga in och att man han hantera rapporter. Dessa kommer testas med end-to-end-lösningen (utifrån webbläsaren som för övrigt kan köras headless m.h.a Xvfb). Relevanta testfall är:
+
+| ID | Krav-id | Beskrivning |
+| - | - | - |
+| 1 | 1 | Administratör kan logga in |
+| 2 | 1 | Administratör kan ej logga in med fel lösenord
+| 3 | 1 | Endast /login är tillgängligt för ej inloggade
+
+* Administratör kan skapa rapport
+* Administratör kan förhandsgranska rapport
 * Förhandsgranska rapport
 * Ta bort rapport
 * Se rapporthistorik
