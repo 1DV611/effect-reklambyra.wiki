@@ -7,6 +7,8 @@ Tidsrapporter (pdf) innehåller först en sammanfattning av arbetade timmar per 
 
 Varje måndag innan morgonmötet (10.00) sammanställer Meri tidsrapporten för föregående iteration samt en uppdaterad summering.
 
+Tips! [Waffle Time Tracking Integration](https://toggl.com/waffle-time-tracking)
+
 [Utdrag från kurshemsidan](https://coursepress.lnu.se/kurs/mjukvaruutvecklingsprojekt-i-grupp/projektet/dokumentation/):
 > Att klara av att rapportera sin tid är ett obligatoriskt moment i kursen. Rapporter i efterhand godkännes ej! Slarva inte med detta!! 
 
