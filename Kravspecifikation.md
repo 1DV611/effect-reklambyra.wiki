@@ -25,24 +25,24 @@ ER vill effektivisera processen genom att låta bygga en applikation som automat
 ### Funktionsspecifikation
 #### **Funktionella krav**
 
-||[Baskrav](https://github.com/1DV611/effect-reklambyra/wiki/Projektvision)|ID|
-|-|-|-|
-|[**Inloggning**](#inloggning)|||
-|Logga in|1|1|
-|[**Användarkonto**](#användarkonto)|||
-|Skapa konto|1|2|
-|Tilldela användarroll|1|3|
-|Aktivera koppling till sociala medier|1|4|
-|Uppdatera kontoinformation|1|5|
-|Söka efter användarkonto|1|6|
-|Radera konto|1|7|
-|[**Rapport**](#rapport)|||
-|Skapa rapport|2|8|
-|Skriva rekommendationer/tips|2|9|
-|Förhandsgranska rapport|2|10|
-|Ta bort rapport|2|11|
-|Se rapporthistorik|2|12|
-|Hämta rapport|2|13| 
+||[Baskrav](https://github.com/1DV611/effect-reklambyra/wiki/Projektvision)|ID|Prio|
+|-|-|-|-|
+|[**Inloggning**](#inloggning)||||
+|Logga in|1|1|13|
+|[**Användarkonto**](#användarkonto)||||
+|Skapa konto|1|2|8|
+|Tilldela användarroll|1|3|9|
+|Aktivera koppling till sociala medier|1|4|1|
+|Uppdatera kontoinformation|1|5|11|
+|Söka efter användarkonto|1|6|10|
+|Radera konto|1|7|12|
+|[**Rapport**](#rapport)||||
+|Skapa rapport|2|8|2|
+|Skriva rekommendationer/tips|2|9|3|
+|Förhandsgranska rapport|2|10|4|
+|Ta bort rapport|2|11|6|
+|Se rapporthistorik|2|12|7|
+|Hämta rapport|2|13|5|
 
 #### _Inloggning_
 Användaren ska autentiseras (identifieras) genom användarnamn och lösenord och om uppgifterna överensstämmer auktoriseras (tilldelas rättigheter) användaren till funktioner och information beroende på användarroll (se [Roller & behörighet](#roller-och-behörighet)).
