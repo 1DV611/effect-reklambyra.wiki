@@ -16,7 +16,7 @@
 - **Konsekvens:** 4
 - **Prioritet:** 4
 - **Strategi:** 
-- **Uppdatering iteration 2:** Vi har fått en kraven och dem verkar ganska tydliga. Sänker sannolikheten från 2 till 1.
+- **Uppdatering iteration 2:** Vi har fått kraven och dem verkar ganska tydliga. Sänker sannolikheten från 2 till 1.
 
 ### R1.2 - Kravändringar
 - **Beskrivning:** Kunden ändrar krav under projektets gång.  
