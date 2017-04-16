@@ -4,9 +4,9 @@
 |--|----|-----------|-----------|----------|---------|
 |R3.3|Felaktig tidsuppskattning.|Något tar längre tid än väntat/planerat.|4|3|12|
 |R3.1|Otillgänglighet.|Någon i projektteamet blir upptagen, sjuk etc.|4|3|12|
-|R3.2|Lärningskurvor.|Bristande kunskap/erfarenhet kan göra att lärningskurvor uppstår, vilket tar upp tid från resurserna för att lära sig.|3|3|9|
 |R2.2|Kommunikation i projektteam.|Kommunikation online kan brista, och vissa saker kan glömmas att tas upp under möten.|3|3|9|
-|R3.7|Oåtkomlig data från APIer|Om det inte är möjligt att få ut viss data genom sidornas API.|2|4|8|   
+|R3.7|Oåtkomlig data från APIer|Om det inte är möjligt att få ut viss data genom sidornas API.|2|4|8|
+|R3.2|Lärningskurvor.|Bristande kunskap/erfarenhet kan göra att lärningskurvor uppstår, vilket tar upp tid från resurserna för att lära sig.|2|3|6|   
 
 ## Scope & Krav  
 
@@ -28,8 +28,8 @@
 ### R1.3 - Fel kravprioritet
 - **Beskrivning:** Kravprioriteten kan vara felaktig, vilket gör att timmar läggs på något onödigt istället för något viktigare.  
 - **Sannolikhet:** 2
-- **Konsekvens:** 4
-- **Prioritet:** 8
+- **Konsekvens:** 3
+- **Prioritet:** 6
 - **Strategi:** 
 
 ## Kommunikation  
@@ -59,10 +59,11 @@
 
 ### R3.2 - Lärningskurvor
 - **Beskrivning:** Bristande kunskap/erfarenhet kan göra att lärningskurvor uppstår, vilket tar upp tid från resurserna för att lära sig. 
-- **Sannolikhet:** 3
+- **Sannolikhet:** 2
 - **Konsekvens:** 3
-- **Prioritet:** 9
+- **Prioritet:** 6
 - **Strategi:** När de tekniska besluten har tagits ska potentiella lärningskurvor undersökas runt Elaborationfasen, det är helt OK att planera tid för att lära sig eller göra research om något. Tar det längre tid än väntat se R3.3.
+- **Uppdatering iteration 3:** För att undvika stora tidskrävande lärningskurvor, har tekniker som alla känner sig bekväma med valts. Sannolikheten sänks till 2.
 
 ### R3.3 - Felaktig tidsuppskattning
 - **Beskrivning:** Något tar längre tid än väntat/planerat.
