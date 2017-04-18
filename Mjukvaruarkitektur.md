@@ -1,12 +1,24 @@
-### Arkitekturellt signifikanta krav
+## Övergripande struktur (baserat på den tekniska dokumentationen)
+
+![Struktur bild](http://i.imgur.com/RACCGJl.png)   
+
+Bilden ovan visar de olika komponenterna i systemet. Det är en klassisk [_client-server_ modell](https://en.wikipedia.org/wiki/Client%E2%80%93server_model), där klienten och servern är så löst kopplade som möjligt.  
+
+### Server  
+Serverns jobb är att kommunicera med de olika API:erna, plocka ut relevant data och skicka den till klienten, möjligen spara en rapport i databasen för att kunna jämföra datan senare. Databasen är i nuläget en Firebase-databas, eftersom det är smidigt och är bra på att spara data i real-tid. Det är också servern som kommunicerar med auth0's autentiseringsserver för att sköta inloggningen till applikationen.  
+
+Serven använder Express.js ramverket som grund för routning bland annat.
+
+### Klient  
+Klientdelen är såklart det användarna ser när de använder systemet. Det sköter användargränssnittet och använder JavaScript, HTML, CSS, och Bootstrap.js för att rendera sidorna. När användaren loggat in kan de välja vad de vill ha ut från API:erna. Sedan använder klienten API-datan, som hämtas och skickas till klienten av servern, för att göra en rapport i form av PDF-fil till användaren.   
+
+### Filstruktur  
+Vi siktar på en någorlunda lös koppling mellan servern och klienten, därför är filer som rör server och klient delar separerade i filstrukturen.  
+...
+
+## Arkitekturellt signifikanta krav
 - [Krav ID: 1 - Inloggning.](https://github.com/1DV611/effect-reklambyra/wiki/Kravspecifikation#inloggning)  
 - [Krav ID: 8 - Rapport.](https://github.com/1DV611/effect-reklambyra/wiki/Kravspecifikation#rapport)  
 
 Dessa kraven valdes eftersom det är grunden på applikationen och tillsammans går dem igenom alla delar av arkitekturen/strukturen. Inloggningen börjar på klienten där användaruppgifter fylls i som sedan går vidare till authentiseringsservern.   
 Rapporten börjar också på klienten, sen tar servern ut datan från de sociala mediernas API som sparas i databasen och skickas till klienten för att visa användaren i en rapport.
-
-### Övergripande struktur (baserat på den tekniska dokumentationen)
-
-![Struktur bild](http://i.imgur.com/RACCGJl.png)  
-
-...
