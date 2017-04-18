@@ -10,7 +10,8 @@ Serverns jobb är att kommunicera med de olika API:erna, plocka ut relevant data
 Serven använder Express.js ramverket som grund för routning bland annat.
 
 ### Klient  
-Klientdelen är såklart det användarna ser när de använder systemet. Det sköter användargränssnittet och använder JavaScript, HTML, CSS, och Bootstrap.js för att rendera sidorna. När användaren loggat in kan de välja vad de vill ha ut från API:erna. Sedan använder klienten API-datan, som hämtas och skickas till klienten av servern, för att göra en rapport i form av PDF-fil till användaren.   
+Klientdelen är såklart det användarna ser när de använder systemet. Det sköter användargränssnittet och använder JavaScript, HTML, CSS, och Bootstrap.js för att rendera sidorna. När användaren loggat in kan de välja vad de vill ha ut från API:erna. Sedan använder klienten API-datan, som hämtas och skickas till klienten av servern, för att göra en rapport i form av PDF-fil till användaren med hjälp av ett bibliotek/ramverk.   
+Chart.js kommer att användas för att rendera snygga tabeller och av API-datan.   
 
 ### Filstruktur  
 Vi siktar på en någorlunda lös koppling mellan servern och klienten, därför är filer som rör server och klient delar separerade i filstrukturen.  
@@ -21,4 +22,5 @@ Vi siktar på en någorlunda lös koppling mellan servern och klienten, därför
 - [Krav ID: 8 - Rapport.](https://github.com/1DV611/effect-reklambyra/wiki/Kravspecifikation#rapport)  
 
 Dessa kraven valdes eftersom det är grunden på applikationen och tillsammans går dem igenom alla delar av arkitekturen/strukturen. Inloggningen börjar på klienten där användaruppgifter fylls i som sedan går vidare till authentiseringsservern.   
-Rapporten börjar också på klienten, sen tar servern ut datan från de sociala mediernas API som sparas i databasen och skickas till klienten för att visa användaren i en rapport.
+Rapporten börjar också på klienten, sen tar servern ut datan från de sociala mediernas API som sparas i databasen och skickas till klienten för att visa användaren i en rapport.   
+...
