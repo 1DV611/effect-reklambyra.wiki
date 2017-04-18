@@ -6,7 +6,7 @@ Av de krav som handlar om kontohantering kommer de bli svåra att testa eftersom
 
 Huvuddelarna som användarna är intresserade av är att man kan logga in och att man han hantera rapporter. Dessa kommer testas med end-to-end-lösningen (utifrån webbläsaren som för övrigt kan köras headless m.h.a Xvfb). Relevanta testfall är:
 
-| ID | Krav-id | Beskrivning |
+| ID | [Krav-ID](https://github.com/1DV611/effect-reklambyra/wiki/Kravspecifikation#funktionsspecifikation) | Beskrivning |
 | - | - | - |
 | 1 | 1 | Administratör kan logga in |
 | 2 | 1 | Administratör kan ej logga in med fel inloggningsuppgifter
