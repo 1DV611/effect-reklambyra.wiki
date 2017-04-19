@@ -30,12 +30,12 @@ Peter:
 * Har ni några önskemål om testverktyg, eller hur testing ska ske?
 
 
-# Andra Mötet
+# Andra Mötet 19/4
 
 Lars:
 
-Vad ska vara annorlunda från existerande plattformar? I o m att det finns massa liknande tjänster, varför inte använda en av dessa? 
+* Vad ska vara annorlunda från existerande plattformar? I o m att det finns massa liknande tjänster, varför inte använda en av dessa? 
 
 Tobias:
 
-Hur vill kunden att presentationen av rapportsidan ska se ut? 
+* Hur vill kunden att presentationen av rapportsidan ska se ut? 
