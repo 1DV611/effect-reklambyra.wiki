@@ -1,3 +1,17 @@
+Erik skriver (2017-04-19):
+
+"Vi har bollat lite med vad vi saknar på nuvarande system (ex. Cyfe, mm), och om det skulle vara någon funktion som särskiljer detta system mot övriga.
+
+En punkt som vore önskvärd rör diagrammen som dök upp som en fråga, och där vore det intressant om möjligheten från vårt håll fanns att kunna välja vilken typ av diagram som skulle presenteras i rapporten - någon möjlighet som vi inte stött på i system vi testat än, i varjefall. 
+Alltså att kunna välja mellan olika diagram - linje, tårta eller stapel mm. Det skulle vara en bonus som skiljer lite från vår vinkel. 
+Om ni har möjlighet att kika på det.
+
+Vi uppskattar också skillnaden mellan befintliga system och detta ni bygger, att vi har möjligheten att skräddarsy det till just de olika sociala medier som vi använder - det brukar alltid saknas just några när man använder ett större antal.
+
+Ang. rapporter så kommer det inom kort."
+
+***
+
 Erik skriver (2017-04-04):
 
 "Här kommer inloggningar till kontot för ByggaUte som exempel, för att ni ska kunna hitta lite live-data och se historik tillbaka i tiden vid behov.
