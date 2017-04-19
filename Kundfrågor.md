@@ -39,3 +39,4 @@ Lars:
 Tobias:
 
 * Hur vill kunden att presentationen av rapportsidan ska se ut? 
+HTML-rapporter eller länkar till PDF:er?
