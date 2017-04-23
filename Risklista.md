@@ -39,7 +39,7 @@
 - **Sannolikhet:** 2
 - **Konsekvens:** 3
 - **Prioritet:** 6
-- **Strategi:** Om kunden vill veta hur projektet går är det upp till de/den kundansvarige att underrätta dem. Kanske med med ett möte eller uppdateringar veckovis, eller om kunden har tillgång till repositoriet helt enkelt.
+- **Strategi:** Om kunden vill veta hur projektet går är det upp till de/den kundansvarige att underrätta dem. Kanske med ett möte eller uppdateringar veckovis, eller om kunden har tillgång till repositoriet helt enkelt.
 
 ### R2.2 - Kommunikation i projektteam
 - **Beskrivning:** Kommunikation online kan brista, och vissa saker kan glömmas att tas upp under möten.  
