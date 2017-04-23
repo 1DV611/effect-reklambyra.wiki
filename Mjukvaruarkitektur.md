@@ -15,7 +15,24 @@ Chart.js kommer att användas för att rendera snygga tabeller och av API-datan.
 
 ### Filstruktur  
 Vi siktar på en någorlunda lös koppling mellan servern och klienten, därför är filer som rör server och klient delar separerade i filstrukturen.  
-...
+
+Filerna är logiskt separerade med beskrivande namn.   
+|--- client   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- css  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- js  
+|--- routes  
+|--- server  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- app.js  
+|--- tests  
+|--- views  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- layouts  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- partials  
+
+Klientkoden som css & klientjavascripten ligger under /client.  
+Express.js routrarna ligger under /routes.  
+app.js som startar servern ligger under /server.     
+Testkod ligger under /tests.  
+Och handlebarstemplates/renderingsfiler ligger under /views.  
 
 ## Arkitekturellt signifikanta krav
 - [Krav ID: 1 - Inloggning.](https://github.com/1DV611/effect-reklambyra/wiki/Kravspecifikation#inloggning)  
