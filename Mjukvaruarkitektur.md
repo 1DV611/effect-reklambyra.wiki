@@ -28,11 +28,11 @@ Filerna är logiskt separerade med beskrivande namn.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- layouts  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- partials  
 
-Klientkoden som css & klientjavascripten ligger under /client.  
-Express.js routrarna ligger under /routes.  
-app.js som startar servern ligger under /server.     
-Testkod ligger under /tests.  
-Och handlebarstemplates/renderingsfiler ligger under /views.  
+Klientkoden som css & klientjavascripten ligger under /client,  
+Express.js routrarna ligger under /routes,  
+app.js som startar servern ligger under /server,     
+testkod ligger under /tests,  
+och handlebarstemplates/renderingsfiler ligger under /views.  
 
 ## Arkitekturellt signifikanta krav
 - [Krav ID: 1 - Inloggning.](https://github.com/1DV611/effect-reklambyra/wiki/Kravspecifikation#inloggning)  
