@@ -3,10 +3,10 @@
 |ID|Namn|Beskrivning|Sannolikhet|Konsekvens|Prioritet|
 |--|----|-----------|-----------|----------|---------|
 |R3.3|Felaktig tidsuppskattning.|Något tar längre tid än väntat/planerat.|4|3|12|
-|R3.1|Otillgänglighet.|Någon i projektteamet blir upptagen, sjuk etc.|4|3|12|
-|R2.2|Kommunikation i projektteam.|Kommunikation online kan brista, och vissa saker kan glömmas att tas upp under möten.|3|3|9|
+|R3.1|Otillgänglighet.|Någon i projektteamet blir upptagen, sjuk etc.|4|2|8|
 |R3.7|Oåtkomlig data från APIer|Om det inte är möjligt att få ut viss data genom sidornas API.|2|4|8|
-|R3.2|Lärningskurvor.|Bristande kunskap/erfarenhet kan göra att lärningskurvor uppstår, vilket tar upp tid från resurserna för att lära sig.|2|3|6|   
+|R3.2|Lärningskurvor.|Bristande kunskap/erfarenhet kan göra att lärningskurvor uppstår, vilket tar upp tid från resurserna för att lära sig.|2|3|6|
+|R1.3|Fel kravprioritet.|Kravprioriteten kan vara felaktig, vilket gör att timmar läggs på något onödigt istället för något viktigare.|2|3|6|   
 
 ## Scope & Krav  
 
@@ -21,9 +21,11 @@
 ### R1.2 - Kravändringar
 - **Beskrivning:** Kunden ändrar krav under projektets gång.  
 - **Sannolikhet:** 2
-- **Konsekvens:** 3
-- **Prioritet:** 6
+- **Konsekvens:** 2
+- **Prioritet:** 4
 - **Strategi:** Det kan vara bra att börja göra basfunktionaliteten, eftersom den inte kommer att ändras så mycket. Ha regelbunden kontakt med kunden och visa vad vi gjort eller planerar att göra så att dem kan säga till så tidigt som möjligt.
+- **Uppdatering iteration 3:** Basfunktionaliteten sätts på plats först sen läggs ytterligare funktionalitet till baserat på vad kunden önskar och hur mycket tid som finns kvar. Konsekvensen sänks från 3 till 2.
+
 
 ### R1.3 - Fel kravprioritet
 - **Beskrivning:** Kravprioriteten kan vara felaktig, vilket gör att timmar läggs på något onödigt istället för något viktigare.  
@@ -36,26 +38,30 @@
 
 ### R2.1 - Kommunikation till kund
 - **Beskrivning:** Kunden får inte reda på projektets utveckling.  
-- **Sannolikhet:** 2
+- **Sannolikhet:** 1
 - **Konsekvens:** 3
-- **Prioritet:** 6
-- **Strategi:** Om kunden vill veta hur projektet går är det upp till de/den kundansvarige att underrätta dem. Kanske med ett möte eller uppdateringar veckovis, eller om kunden har tillgång till repositoriet helt enkelt.
+- **Prioritet:** 3
+- **Strategi:** Om kunden vill veta hur projektet går är det upp till de/den kundansvarige att underrätta dem. Kanske med ett möte eller uppdateringar veckovis.
+- **Uppdatering iteration 3:** Regelbundna uppdateringar ges i form av möten, eller om det inte är mycket nytt via mail. Sänker sannolikheten från 2 till 1.
+
 
 ### R2.2 - Kommunikation i projektteam
 - **Beskrivning:** Kommunikation online kan brista, och vissa saker kan glömmas att tas upp under möten.  
-- **Sannolikhet:** 3
-- **Konsekvens:** 3
-- **Prioritet:** 9
-- **Strategi:**   
+- **Sannolikhet:** 2
+- **Konsekvens:** 2
+- **Prioritet:** 4
+- **Strategi:** Google Hangouts används som mötesplats och om det strular används backupprogram som Skype. Kommunikation sker också i Slack.
+- **Uppdatering iteration 3:** När det är problem med Hangouts har det gått bra med Skype eller vice versa. Sänker både sannolikheten och konsekvensen från 3 till 2. 
 
 ## Resurser & Team  
 
 ### R3.1 - Otillgänglighet
 - **Beskrivning:** Någon i projektteamet blir upptagen, sjuk etc.  
 - **Sannolikhet:** 4
-- **Konsekvens:** 3
-- **Prioritet:** 12
+- **Konsekvens:** 2
+- **Prioritet:** 8
 - **Strategi:** När detta händer är det upp till var och en att jobba ikapp timmarna, som beskrivs i konfliktkontraktet. Det är också viktigt att kommunicera med resten av teamet så dem vet om de behöver täcka för den som är borta eller inte.
+- **Uppdatering iteration 3:** Eftersom vi är ganska många i gruppen (5 stycken) har det gått bra ändå när någon är borta. Sänker konsekvensen från 3 till 2.
 
 ### R3.2 - Lärningskurvor
 - **Beskrivning:** Bristande kunskap/erfarenhet kan göra att lärningskurvor uppstår, vilket tar upp tid från resurserna för att lära sig. 
