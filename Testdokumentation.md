@@ -12,13 +12,14 @@ Huvuddelarna som användarna är intresserade av är att man kan logga in och at
 | 2 | 1 | Administratör kan ej logga in med fel inloggningsuppgifter
 | 3 | 1 | Redirect till /login när ej inloggad försöker komma åt url för inloggade
 | 4 | 1 | Endast /login är tillgängligt för ej inloggade
-
-* Administratör kan skapa rapport
-* Administratör kan förhandsgranska rapport
-* Förhandsgranska rapport
-* Ta bort rapport
-* Se rapporthistorik
-* Hämta rapport
+| 5 | 8 | Administratör kan skapa rapport
+| 6 | 9 | Administratör kan lägga till info till rapport
+| 7 | 10 | Administratör kan förhandsgranska rapport
+| 8 | 11 | Administratör kan ta bort tidigare rapport
+| 9 | 12 | Administratör kan lista tidigare rapporter
+| 10 | 12 | Kund kan lista tidigare rapporter
+| 11 | 13 | Administratör kan ladda ner rapport i pdf-format
+| 12 | 13 | Kund kan ladda ner rapport i pdf-format
 
 Kravspecifikationen ligger som direkt grund för vad som skall mynna ut i testscenarier. De specifika test scenarioerna kommer finnas som källkod i test-mappen.
 
