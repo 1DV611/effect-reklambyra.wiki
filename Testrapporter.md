@@ -1,10 +1,10 @@
 #### w16 (Iteration 4, Elaboration)
-* Datum:
-* Version:
-* Testkommando:
-* Röda test:
+* Datum: 2017-04-23
+* Version: 42df247ce2ba0a01bbd2d58da7f1361d34e3c868
+* Testkommando: `npm test` i Debian med geckodriver0_11_Linux.
+* Röda test: Inga.
 
-* Kommentar:
+* Kommentar: Geckodrivern för Linux har fått ett nytt namn: geckodriver0_11_Linux. Felande test borttaget. Det råder viss testbrist.
 
 #### w15 (Iteration 3, Elaboration)
 * Datum: 2017-04-12
