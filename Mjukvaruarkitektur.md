@@ -40,4 +40,12 @@ och handlebarstemplates/renderingsfiler ligger under /views.
 
 Dessa kraven valdes eftersom det är grunden på applikationen och tillsammans går dem igenom alla delar av arkitekturen/strukturen. Inloggningen börjar på klienten där användaruppgifter fylls i som sedan går vidare till authentiseringsservern.   
 Rapporten börjar också på klienten, sen tar servern ut datan från de sociala mediernas API som sparas i databasen och skickas till klienten för att visa användaren i en rapport.   
-...
+
+### Implementation  
+**Krav ID 1 - Inloggning**  
+I mappen views finns handlebars partials för varje sida, inklusive login, som sedan serveras till klienten av servern. Detta görs i mappen routes där start.js hanterar inloggningen. Login-informationen skickas till authentiseringsservern auth0 som omdirigerar (redirect) användaren till /callback, som också hanteras av start.js. Där finns authentiseringsdatan i parametern req. Om inloggningen gick bra omdirigeras användaren till /user som hanteras av user.js.  
+[Interaktionsdiagram kommer]
+
+**Krav ID 8 - Rapport**  
+Efter inloggning kan användaren välja att skapa en rapport. ...  
+[Interaktionsdiagram kommer]
