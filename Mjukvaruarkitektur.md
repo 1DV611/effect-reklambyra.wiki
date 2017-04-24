@@ -45,10 +45,12 @@ Rapporten börjar också på klienten, sen tar servern ut datan från de sociala
 **Krav ID 1 - Inloggning**  
 I mappen views finns handlebars partials för varje sida, inklusive login, som sedan serveras till klienten av servern. Detta görs i mappen routes där start.js hanterar inloggningen. Login-informationen skickas till authentiseringsservern auth0 som omdirigerar (redirect) användaren till /callback, som också hanteras av start.js. Där finns authentiseringsdatan i parametern req. Om inloggningen gick bra omdirigeras användaren till /user som hanteras av user.js.  
 
-Nedan är ett sekvensdiagram som beskriver detta. Eftersom sekvensdiagram är mer inriktat mot objektorienterade språk är det möjligt att den inte helt följer UMLs standarder, men den är bara för att ge en övergripande vy på hur systemet fungerar.  
+Nedan är ett sekvensdiagram som beskriver detta. Eftersom sekvensdiagram är mer inriktat mot objektorienterade språk så består diagrammen av komponenterna istället för objekt. Det är för att kunna ge en övergripande vy av systemet.  
 'Client' är webbläsaren och diagrammet börjar när användaren tryckt på login knappen.
-![Sequence diagram för inloggning](http://i.imgur.com/i9i3K5O.png)   
+![Sequence diagram för inloggning](http://i.imgur.com/5PpvSKI.png)   
 
 **Krav ID 8 - Rapport**  
-Efter inloggning kan användaren välja att skapa en rapport. ...  
-[Interaktionsdiagram kommer]
+Efter inloggning kan användaren välja att skapa en rapport. När användaren trycker på Preview-knappen som tar användaren till /user/preview som hanteras av user.js. Där tas datan från API:erna ut och skickas tillbaka till klienten, som skapar rapporten.  
+
+Nedan är ett sekvensdiagram för detta. 'Client' är webbläsaren och diagrammet börjar när användaren är inloggad och trycker på Preview-knappen.  
+![Sequence diagram för att skapa en rapport](http://i.imgur.com/pAZbsKZ.png)   
