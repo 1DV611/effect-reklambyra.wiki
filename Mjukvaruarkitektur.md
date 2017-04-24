@@ -5,7 +5,7 @@
 Bilden ovan visar de olika komponenterna i systemet. Det är en klassisk [_client-server_ modell](https://en.wikipedia.org/wiki/Client%E2%80%93server_model), där klienten och servern är så löst kopplade som möjligt.  
 
 ### Server  
-Serverns jobb är att kommunicera med de olika API:erna, plocka ut relevant data och skicka den till klienten, möjligen spara en rapport i databasen för att kunna jämföra datan senare. Databasen är i nuläget en Firebase-databas, eftersom det är smidigt och är bra på att spara data i real-tid. Det är också servern som kommunicerar med auth0's autentiseringsserver för att sköta inloggningen till applikationen.  
+Serverns jobb är att kommunicera med de olika API:erna, plocka ut relevant data och skicka den till klienten, möjligen spara en rapport i databasen för att kunna jämföra datan senare. Databasen är MongoDB som kommer hanteras med Robomongo. Det är också servern som kommunicerar med auth0's autentiseringsserver för att sköta inloggningen till applikationen.  
 
 Serven använder Express.js ramverket som grund för routning bland annat.
 
