@@ -25,4 +25,4 @@ Kravspecifikationen ligger som direkt grund för vad som skall mynna ut i testsc
 
 Om tid finnes så vore det också bra att testa dataflödet mellan de olika delarna nämnda i den tekniska dokumentationen. Viktigt är dock att samtliga delar kollas manuellt, både av systemets utvecklare och dess framtida administratörer, när vi närmar oss Transition-fasen (om inte tidigare).
 
-Testrapporter läggs upp löpande på https://github.com/1DV611/effect-reklambyra/wiki/Testrapporter.
+Testrapporter läggs upp löpande veckovis av testansvarig på https://github.com/1DV611/effect-reklambyra/wiki/Testrapporter.
