@@ -1,6 +1,6 @@
 ## Övergripande struktur (baserat på den tekniska dokumentationen)
 
-![Struktur bild](http://i.imgur.com/RACCGJl.png)   
+![Struktur bild](http://i.imgur.com/f93YOYr.png)   
 
 Bilden ovan visar de olika komponenterna i systemet. Det är en klassisk [_client-server_ modell](https://en.wikipedia.org/wiki/Client%E2%80%93server_model), där klienten och servern är så löst kopplade som möjligt.  
 
