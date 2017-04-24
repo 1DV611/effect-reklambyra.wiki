@@ -4,7 +4,7 @@
 |--|----|-----------|-----------|----------|---------|
 |R3.3|Felaktig tidsuppskattning.|Något tar längre tid än väntat/planerat.|4|3|12|
 |R3.1|Otillgänglighet.|Någon i projektteamet blir upptagen, sjuk etc.|4|2|8|
-|R3.7|Oåtkomlig data från APIer|Om det inte är möjligt att få ut viss data genom sidornas API.|2|4|8|
+|R3.7|Oåtkomlig data från APIer|Om det inte är möjligt att få ut viss data genom sidornas API.|2|3|6|
 |R3.2|Lärningskurvor.|Bristande kunskap/erfarenhet kan göra att lärningskurvor uppstår, vilket tar upp tid från resurserna för att lära sig.|2|3|6|
 |R1.3|Fel kravprioritet.|Kravprioriteten kan vara felaktig, vilket gör att timmar läggs på något onödigt istället för något viktigare.|2|3|6|   
 
@@ -103,7 +103,8 @@
 ### R3.7 - Oåtkomlig data från APIer
 - **Beskrivning:** Om det inte är möjligt att få ut viss data genom sidornas API.
 - **Sannolikhet:** 2
-- **Konsekvens:** 4
-- **Prioritet:** 8
+- **Konsekvens:** 3
+- **Prioritet:** 6
 - **Strategi:** Undersökningar måste göras om vad som behövs för att få ut datan från APIerna och om det ens är möjligt. Om det inte är möjligt måste alternativa lösningar hittas, som en länk till där datan finns så får användaren manuellt fylla i det eller liknande.
 - **Uppdatering iteration 3:** Har gjort undersökningar på APIerna och det verkar vara bra stöd för i stort sett alla. Sänker sannolikheten 3, till 2.
+- **Uppdatering iteration 4:** Om det är någon enstaka sida där det inte finns API stöd kan man inkludera en länk och möjlighet att fylla i datan manuellt, och möjlighet att välja bort den sidan helt om man inte vill göra det manuellt.
