@@ -15,7 +15,7 @@ Vi kan tänka på lösningen som bestående av fem delar:
     * Express.js
     * Passport
 * Databasen
-    * Firebase - lagring av rapportdata
+    * Robomongo (MongoDB) - lagring av rapportdata
 * Authentiserings- och kontotjänst
     * Auth0
 * Sociala medier
