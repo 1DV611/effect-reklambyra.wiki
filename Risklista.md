@@ -2,8 +2,8 @@
 ## Topp 5 risker  
 |ID|Namn|Beskrivning|Sannolikhet|Konsekvens|Prioritet|
 |--|----|-----------|-----------|----------|---------|
-|R3.3|Felaktig tidsuppskattning.|Något tar längre tid än väntat/planerat.|4|3|12|
 |R3.1|Otillgänglighet.|Någon i projektteamet blir upptagen, sjuk etc.|4|2|8|
+|R3.3|Felaktig tidsuppskattning.|Något tar längre tid än väntat/planerat.|2|3|6|
 |R3.7|Oåtkomlig data från APIer|Om det inte är möjligt att få ut viss data genom sidornas API.|2|3|6|
 |R3.2|Lärningskurvor.|Bristande kunskap/erfarenhet kan göra att lärningskurvor uppstår, vilket tar upp tid från resurserna för att lära sig.|2|3|6|
 |R1.3|Fel kravprioritet.|Kravprioriteten kan vara felaktig, vilket gör att timmar läggs på något onödigt istället för något viktigare.|2|3|6|   
@@ -73,10 +73,11 @@
 
 ### R3.3 - Felaktig tidsuppskattning
 - **Beskrivning:** Något tar längre tid än väntat/planerat.
-- **Sannolikhet:** 4
+- **Sannolikhet:** 2
 - **Konsekvens:** 3
-- **Prioritet:** 12
+- **Prioritet:** 6
 - **Strategi:** Det kan vara en bra idé att planera tiden lite generöst, alltså om man är osäker på hur mycket tid något tar att utföra planera hellre in mer tid än mindre. Eftersom vi jobbar i en iterativ miljö kan vi lättare planera om varje iteration. Inträffar detta måste det framföras till resten av teamet så nästa iteration kan planeras utifrån det, och om nödvändigt kan fler personer delegeras till uppgiften.
+- **Uppdatering iteration 4:** Eftersom vi har valt tekniker vi är vana vid har vi bra koll på hur lång tid saker tar. Sänker sannolikhet från 4 till 2.
 
 ### R3.4 - Tidsdokumentation
 - **Beskrivning:** Arbetstider dokumenteras inte på ett bra sätt, leder till att ingen vet hur länge man har jobbat.
