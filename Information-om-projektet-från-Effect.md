@@ -1,3 +1,14 @@
+Erik skriver (2017-04-26):
+
+Här kommer lite fler rapporter. 
+Cyfe ligger nära men vi skulle vilja ha en större frihet i presentationen av dat exempelvis vad gäller val av diagramtyp, presentation osv.
+
+Ang. synpunkter ser det just nu ut som det passar bäst för oss att skicka dem över mail, men om det ändrar sig och vi vill köra ett möte efter att ha tittat på prototypen så försöker vi ordna något - men jag tror det passar bäst med mail just nu.
+
+[Rapporter](https://drive.google.com/drive/folders/0Bx-IzqAzLZAedW5PNmVET2o3UmM?usp=sharing)
+
+***
+
 Erik skriver (2017-04-19):
 
 "Vi har bollat lite med vad vi saknar på nuvarande system (ex. Cyfe, mm), och om det skulle vara någon funktion som särskiljer detta system mot övriga.
