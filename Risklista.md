@@ -2,7 +2,7 @@
 ## Topp 5 risker  
 |ID|Namn|Beskrivning|Sannolikhet|Konsekvens|Prioritet|
 |--|----|-----------|-----------|----------|---------|
-|R3.1|Otillgänglighet.|Någon i projektteamet blir upptagen, sjuk etc.|4|2|8|
+|R3.1|Otillgänglighet.|Någon i projektteamet blir upptagen, sjuk etc.|3|2|6|
 |R3.3|Felaktig tidsuppskattning.|Något tar längre tid än väntat/planerat.|2|3|6|
 |R3.7|Oåtkomlig data från APIer|Om det inte är möjligt att få ut viss data genom sidornas API.|2|3|6|
 |R1.2|Kravändringar.|Kunden ändrar krav under projektets gång.|2|2|4|   
@@ -61,9 +61,9 @@
 
 ### R3.1 - Otillgänglighet
 - **Beskrivning:** Någon i projektteamet blir upptagen, sjuk etc.  
-- **Sannolikhet:** 4
+- **Sannolikhet:** 3
 - **Konsekvens:** 2
-- **Prioritet:** 8
+- **Prioritet:** 6
 - **Strategi:** När detta händer är det upp till var och en att jobba ikapp timmarna, som beskrivs i konfliktkontraktet. Det är också viktigt att kommunicera med resten av teamet så dem vet om de behöver täcka för den som är borta eller inte.
 - **Uppdatering iteration 3:** Eftersom vi är ganska många i gruppen (5 stycken) har det gått bra ändå när någon är borta. Sänker konsekvensen från 3 till 2.
 
