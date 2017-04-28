@@ -23,6 +23,10 @@ Huvuddelarna som användarna är intresserade av är att man kan logga in och at
 
 Kravspecifikationen ligger som direkt grund för vad som skall mynna ut i testscenarier. De specifika test scenarioerna kommer finnas som källkod i test-mappen.
 
+Spårbarhet från testkod till baskrav och vice versa möjliggörs med hjälp av en trädstruktur uttryckt i tabeller där ID mappas till varandra.
+
+För automatiska test beskrivs test scenarios och test data endast i form av kod.
+
 Om tid finnes så vore det också bra att testa dataflödet mellan de olika delarna nämnda i den tekniska dokumentationen. Viktigt är dock att samtliga delar kollas manuellt, både av systemets utvecklare och dess framtida administratörer, när vi närmar oss Transition-fasen (om inte tidigare).
 
 Tid för gemensam, exploratory testing kommer planeras in under Construction-fasen. Se #76.
