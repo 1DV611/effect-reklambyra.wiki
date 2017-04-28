@@ -1,4 +1,12 @@
-#### w16 (Iteration 4, Elaboration)
+#### w17 (Iteration 4, Elaboration)
+* Datum: 2017-04-28
+* Version: 42df247ce2ba0a01bbd2d58da7f1361d34e3c868
+* Testkommando: `npm test` i Debian med geckodriver0_11_Linux.
+* Röda test: Inga.
+
+* Kommentar: Alla test har fått ID för sökbarhet, men p.g.a. tidsbrist har inga nya test lagts till. Faktum är att inte ens master har ändrats sedan sist testrapport. 
+
+#### w16 (Iteration 3, Elaboration)
 * Datum: 2017-04-23
 * Version: 42df247ce2ba0a01bbd2d58da7f1361d34e3c868
 * Testkommando: `npm test` i Debian med geckodriver0_11_Linux.
