@@ -5,18 +5,21 @@
 |R3.1|Otillgänglighet.|Någon i projektteamet blir upptagen, sjuk etc.|4|2|8|
 |R3.3|Felaktig tidsuppskattning.|Något tar längre tid än väntat/planerat.|2|3|6|
 |R3.7|Oåtkomlig data från APIer|Om det inte är möjligt att få ut viss data genom sidornas API.|2|3|6|
-|R3.2|Lärningskurvor.|Bristande kunskap/erfarenhet kan göra att lärningskurvor uppstår, vilket tar upp tid från resurserna för att lära sig.|2|3|6|
-|R1.3|Fel kravprioritet.|Kravprioriteten kan vara felaktig, vilket gör att timmar läggs på något onödigt istället för något viktigare.|2|3|6|   
+|R1.2|Kravändringar.|Kunden ändrar krav under projektets gång.|2|2|4|   
+|R2.2|Kommunikation i projektteam.|Kommunikation online kan brista, och vissa saker kan glömmas att tas upp under möten.|2|2|4|  
+
 
 ## Scope & Krav  
 
 ### R1.1 - Otydliga krav
 - **Beskrivning:** Kunden ger otydliga/odefinierade krav eller förväntningar.  
 - **Sannolikhet:** 1
-- **Konsekvens:** 4
-- **Prioritet:** 4
+- **Konsekvens:** 2
+- **Prioritet:** 2
 - **Strategi:** 
 - **Uppdatering iteration 2:** Vi har fått kraven och dem verkar ganska tydliga. Sänker sannolikheten från 2 till 1.
+- **Uppdatering iteration 4:** Regelbundna möten hålls med kunden där eventuella frågetecken kan tas upp. Sänker konsekvensen från 4 till 2.
+
 
 ### R1.2 - Kravändringar
 - **Beskrivning:** Kunden ändrar krav under projektets gång.  
@@ -29,10 +32,11 @@
 
 ### R1.3 - Fel kravprioritet
 - **Beskrivning:** Kravprioriteten kan vara felaktig, vilket gör att timmar läggs på något onödigt istället för något viktigare.  
-- **Sannolikhet:** 2
+- **Sannolikhet:** 1
 - **Konsekvens:** 3
-- **Prioritet:** 6
-- **Strategi:** 
+- **Prioritet:** 3
+- **Strategi:** En kravspecifikation ska göras som listar och prioriterar kraven baserat på kundens önskningar.
+- **Uppdatering iteration 4:** Kravspecifikationen är satt med tydliga prioriteringar. Sänker sannolikheten från 2 till 1.
 
 ## Kommunikation  
 
@@ -65,11 +69,12 @@
 
 ### R3.2 - Lärningskurvor
 - **Beskrivning:** Bristande kunskap/erfarenhet kan göra att lärningskurvor uppstår, vilket tar upp tid från resurserna för att lära sig. 
-- **Sannolikhet:** 2
+- **Sannolikhet:** 1
 - **Konsekvens:** 3
-- **Prioritet:** 6
+- **Prioritet:** 3
 - **Strategi:** När de tekniska besluten har tagits ska potentiella lärningskurvor undersökas runt Elaborationfasen, det är helt OK att planera tid för att lära sig eller göra research om något. Tar det längre tid än väntat se R3.3.
 - **Uppdatering iteration 3:** För att undvika stora tidskrävande lärningskurvor, har tekniker som alla känner sig bekväma med valts. Sannolikheten sänks till 2.
+- **Uppdatering iteration 4:** Alla känner sig säkra med tekniker och verktyg. Sannolikheten sänks till 1.
 
 ### R3.3 - Felaktig tidsuppskattning
 - **Beskrivning:** Något tar längre tid än väntat/planerat.
