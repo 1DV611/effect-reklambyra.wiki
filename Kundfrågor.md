@@ -40,3 +40,8 @@ Tobias:
 
 * Hur vill kunden att presentationen av rapportsidan ska se ut? 
 HTML-rapporter eller länkar till PDF:er?
+
+
+# Nästa Möte
+
+Ska Instagram vara med? Finns som exempel login men inte i kravspec.
