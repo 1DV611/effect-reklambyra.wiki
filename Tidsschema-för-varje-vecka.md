@@ -1,4 +1,4 @@
-## Varje vecka(Iteration) ska 18 timmar uppnås av varje gruppmedlem. 
+## Varje vecka(Iteration) är det tänkt att 18 timmar ska uppnås av varje gruppmedlem. 
 
 ### Tider 
 *(Tanken är att alla gruppmedlemmar ska närvara på de utsatta tiderna så vi får ett bra sammarbete och kan man inte närvara så har man ett personligt ansvar att ta igen tiden.)*
