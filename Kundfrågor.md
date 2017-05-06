@@ -51,3 +51,11 @@ https://moz.com/community/q/keywords-api
 https://moz.com/help/guides/moz-api/mozscape/api-reference/top-pages
 - finns inte med i deras API spec
 - Vi behöver ett adwords manager konto / API tokens.
+- Vad för typ av likes? För en page? har en kund flera pages? Isf samanfatta?
+- https://developers.facebook.com/docs/graph-api/reference/page/
+- fan_count / engagement? 
+- vi behöver ett facebook konto
+
+
+
+
