@@ -50,4 +50,4 @@ https://moz.com/community/q/keywords-api
 - hur tar ni fram det manuellt idag och kan vi göra ett bra interface för er att spara in den datan med istället?
 https://moz.com/help/guides/moz-api/mozscape/api-reference/top-pages
 - finns inte med i deras API spec
-
+- Vi behöver ett adwords manager konto / API tokens.
