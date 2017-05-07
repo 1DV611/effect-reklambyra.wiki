@@ -54,8 +54,8 @@ https://moz.com/help/guides/moz-api/mozscape/api-reference/top-pages
 - Vad för typ av likes? För en page? har en kund flera pages? Isf samanfatta?
 - https://developers.facebook.com/docs/graph-api/reference/page/
 - fan_count / engagement? 
-- vi behöver ett facebook konto
-
+- vi behöver ett facebook konto som har Pages
+- För Instagram vad är kravet? Likes? Isf hur? Kan hämta ut senaste media och få totala likes, isf måste vi jämföra mot tidigare sparad data. Endast likes för media uppladdat aktuell månad? 
 
 
 
