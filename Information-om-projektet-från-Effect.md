@@ -1,3 +1,15 @@
+Erik skriver (2017-05-05):
+
+Spännande!
+
+Jag har tittat igenom [demot](https://youtu.be/At1QU599WwU) och grundläggande funktioner verkar fungera fint. Väldigt kul att se.
+Det vore intressant längre fram med förklaring med kopplingarna med Auth0 och Google som dyker upp där, bl.a - men jag ser att det fungerar!
+
+Hur ser ni på kommande uppdateringar, vad ligger härnäst på tur - så att säga?
+
+***
+
+
 Erik skriver (2017-04-26):
 
 Här kommer lite fler rapporter. 
