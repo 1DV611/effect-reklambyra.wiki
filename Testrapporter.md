@@ -6,9 +6,6 @@
 
 * Kommentar: Det blev en del röda test först men det hade med testerna-filen att göra. Testfilen återställs. Tyvärr verkar körningen känslig för vilken ordning testen sker i, vilket gör körningen bräcklig. UI:t ändrar och har ändrats mycket senaste iterationen och kommer snart vara lämpligt att införa test för.
 
-
-* Kommentar: Alla test har fått ID för sökbarhet, men p.g.a. tidsbrist har inga nya test lagts till. Faktum är att inte ens master har ändrats sedan sist testrapport.
-
 #### w17 (Iteration 4, Elaboration)
 * Datum: 2017-04-28
 * Version: 42df247ce2ba0a01bbd2d58da7f1361d34e3c868
