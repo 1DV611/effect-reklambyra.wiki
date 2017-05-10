@@ -57,5 +57,6 @@ https://moz.com/help/guides/moz-api/mozscape/api-reference/top-pages
 - vi behöver ett facebook konto som har Pages
 - För Instagram vad är kravet? Likes? Isf hur? Kan hämta ut senaste media och få totala likes, isf måste vi jämföra mot tidigare sparad data. Endast likes för media uppladdat aktuell månad? 
 - vi behöver ett linkedin konto
+- Ska Pinterest vara med? Det är med i en av rapporterna men inte i listan av sidorna vi fick.
 
 
