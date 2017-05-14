@@ -4,6 +4,10 @@
 
 Bilden ovan visar de olika komponenterna i systemet. Det är en klassisk [_client-server_ modell](https://en.wikipedia.org/wiki/Client%E2%80%93server_model), där klienten och servern är så löst kopplade som möjligt.  
 
+### Förkunskaper  
+Det här projektet kräver kunskaper inom Node.js, JavaScript, Bootstrap.js, och grundläggande kunskaper inom MongoDB. För att förstå API:erna behövs dokumentationen för varje API studeras.  
+Dokumentationen använder sig av [sekvens diagram](https://en.wikipedia.org/wiki/Sequence_diagram).
+
 ### Server  
 Serverns jobb är att kommunicera med de olika API:erna, plocka ut relevant data och skicka den till klienten, möjligen spara en rapport i databasen för att kunna jämföra datan senare. Databasen är MongoDB som kommer hanteras med Robomongo. Det är också servern som kommunicerar med den externa tjänsten auth0's autentiseringsserver för att sköta inloggningen till applikationen.  
 
