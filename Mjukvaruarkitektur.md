@@ -29,10 +29,10 @@ Filerna är logiskt separerade med beskrivande namn.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- [partials](https://github.com/1DV611/effect-reklambyra/tree/master/views/partials)  
 
 Klientkoden som css & klientjavascripten ligger under [/client](https://github.com/1DV611/effect-reklambyra/tree/master/client),  
-Express.js routrarna ligger under /routes,  
-[app.js](https://github.com/1DV611/effect-reklambyra/blob/master/server/app.js) som startar servern ligger under /server,     
-testkod ligger under /tests,  
-och handlebarstemplates/renderingsfiler ligger under /views.  
+Express.js routrarna ligger under /routes[/routes](https://github.com/1DV611/effect-reklambyra/tree/master/routes),  
+[app.js](https://github.com/1DV611/effect-reklambyra/blob/master/server/app.js) som startar servern ligger under [/server](https://github.com/1DV611/effect-reklambyra/tree/master/server),     
+testkod ligger under [/tests](https://github.com/1DV611/effect-reklambyra/tree/master/tests),  
+och handlebarstemplates/renderingsfiler ligger under [/views](https://github.com/1DV611/effect-reklambyra/tree/master/views).  
 
 ## Arkitekturellt signifikanta krav
 - [Krav ID: 1 - Inloggning.](https://github.com/1DV611/effect-reklambyra/wiki/Kravspecifikation#inloggning)  
