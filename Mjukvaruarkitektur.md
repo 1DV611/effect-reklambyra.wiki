@@ -5,7 +5,7 @@
 Bilden ovan visar de olika komponenterna i systemet. Det är en klassisk [_client-server_ modell](https://en.wikipedia.org/wiki/Client%E2%80%93server_model), där klienten och servern är så löst kopplade som möjligt.  
 
 ### Server  
-Serverns jobb är att kommunicera med de olika API:erna, plocka ut relevant data och skicka den till klienten, möjligen spara en rapport i databasen för att kunna jämföra datan senare. Databasen är MongoDB som kommer hanteras med Robomongo. Det är också servern som kommunicerar med auth0's autentiseringsserver för att sköta inloggningen till applikationen.  
+Serverns jobb är att kommunicera med de olika API:erna, plocka ut relevant data och skicka den till klienten, möjligen spara en rapport i databasen för att kunna jämföra datan senare. Databasen är MongoDB som kommer hanteras med Robomongo. Det är också servern som kommunicerar med den externa tjänsten auth0's autentiseringsserver för att sköta inloggningen till applikationen.  
 
 Serven använder Express.js ramverket som grund för routning bland annat.
 
@@ -20,6 +20,8 @@ Filerna är logiskt separerade med beskrivande namn.
 |--- [client](https://github.com/1DV611/effect-reklambyra/tree/master/client)   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- [css](https://github.com/1DV611/effect-reklambyra/tree/master/client/css)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- [js](https://github.com/1DV611/effect-reklambyra/tree/master/client/js)  
+|--- [model](https://github.com/1DV611/effect-reklambyra/tree/master/model)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- [APIs](https://github.com/1DV611/effect-reklambyra/tree/master/model/APIs)
 |--- [routes](https://github.com/1DV611/effect-reklambyra/tree/master/routes)  
 |--- [server](https://github.com/1DV611/effect-reklambyra/tree/master/server)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- [app.js](https://github.com/1DV611/effect-reklambyra/blob/master/server/app.js)  
@@ -54,3 +56,8 @@ Efter inloggning kan användaren välja att skapa en rapport. När användaren t
 
 Nedan är ett sekvensdiagram för detta. 'Client' är webbläsaren och diagrammet börjar när användaren är inloggad och trycker på Preview-knappen.  
 ![Sequence diagram för att skapa en rapport](http://i.imgur.com/pAZbsKZ.png)   
+
+### Vidareutveckling  
+Koden för varje API är separerade i filer placerade i [model/APIs](https://github.com/1DV611/effect-reklambyra/tree/master/model/APIs). Dessa filer kallas sedan av [callAPIs.js](https://github.com/1DV611/effect-reklambyra/blob/master/model/callAPIs.js), där det kontrolleras vilka API:er som ska kallas.   
+Alla API:er skiljer sig åt när det gäller att få ut data så det är bäst att undersöka dokumentationen för varje API.  
+När ett nytt API ska stödjas behövs alltså [callAPIs.js](https://github.com/1DV611/effect-reklambyra/blob/master/model/callAPIs.js) uppdateras, en ny fil som kommunicerar med de nya API:et baserat på deras dokumentation ska läggas i [model/APIs](https://github.com/1DV611/effect-reklambyra/tree/master/model/APIs). Databasen måste också uppdateras för att stödja de nya API:et, vilket görs i databasscheman i [model/schemas](https://github.com/1DV611/effect-reklambyra/tree/master/model/schemas)
