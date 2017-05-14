@@ -1,4 +1,4 @@
-## Övergripande struktur (baserat på den tekniska dokumentationen)
+## Övergripande struktur (baserat på den [tekniska dokumentationen](https://github.com/1DV611/effect-reklambyra/wiki/Teknisk-dokumentation))
 
 ![Struktur bild](http://i.imgur.com/f93YOYr.png)   
 
@@ -17,20 +17,20 @@ Chart.js kommer att användas för att rendera snygga tabeller och av API-datan.
 Vi siktar på en någorlunda lös koppling mellan servern och klienten, därför är filer som rör server och klient delar separerade i filstrukturen.  
 
 Filerna är logiskt separerade med beskrivande namn.   
-|--- client   
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- css  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- js  
-|--- routes  
-|--- server  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- app.js  
-|--- tests  
-|--- views  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- layouts  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- partials  
+|--- [client](https://github.com/1DV611/effect-reklambyra/tree/master/client)   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- [css](https://github.com/1DV611/effect-reklambyra/tree/master/client/css)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- [js](https://github.com/1DV611/effect-reklambyra/tree/master/client/js)  
+|--- [routes](https://github.com/1DV611/effect-reklambyra/tree/master/routes)  
+|--- [server](https://github.com/1DV611/effect-reklambyra/tree/master/server)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- [app.js](https://github.com/1DV611/effect-reklambyra/blob/master/server/app.js)  
+|--- [tests](https://github.com/1DV611/effect-reklambyra/tree/master/tests)  
+|--- [views](https://github.com/1DV611/effect-reklambyra/tree/master/views)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- [layouts](https://github.com/1DV611/effect-reklambyra/tree/master/views/layouts)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- [partials](https://github.com/1DV611/effect-reklambyra/tree/master/views/partials)  
 
-Klientkoden som css & klientjavascripten ligger under /client,  
+Klientkoden som css & klientjavascripten ligger under [/client](https://github.com/1DV611/effect-reklambyra/tree/master/client),  
 Express.js routrarna ligger under /routes,  
-app.js som startar servern ligger under /server,     
+[app.js](https://github.com/1DV611/effect-reklambyra/blob/master/server/app.js) som startar servern ligger under /server,     
 testkod ligger under /tests,  
 och handlebarstemplates/renderingsfiler ligger under /views.  
 
@@ -43,14 +43,14 @@ Rapporten börjar också på klienten, sen tar servern ut datan från de sociala
 
 ### Implementation  
 **Krav ID 1 - Inloggning**  
-I mappen views finns handlebars partials för varje sida, inklusive login, som sedan serveras till klienten av servern. Detta görs i mappen routes där start.js hanterar inloggningen. Login-informationen skickas till authentiseringsservern auth0 som omdirigerar (redirect) användaren till /callback, som också hanteras av start.js. Där finns authentiseringsdatan i parametern req. Om inloggningen gick bra omdirigeras användaren till /user som hanteras av user.js.  
+I mappen views finns handlebars partials för varje sida, inklusive login, som sedan serveras till klienten av servern. Detta görs i mappen routes där [start.js](https://github.com/1DV611/effect-reklambyra/blob/master/routes/start.js) hanterar inloggningen. Login-informationen skickas till authentiseringsservern auth0 som omdirigerar (redirect) användaren till /callback, som också hanteras av [start.js](https://github.com/1DV611/effect-reklambyra/blob/master/routes/start.js). Där finns authentiseringsdatan i parametern req. Om inloggningen gick bra omdirigeras användaren till /user som hanteras av [user.js](https://github.com/1DV611/effect-reklambyra/blob/master/routes/user.js).  
 
 Nedan är ett sekvensdiagram som beskriver detta. Eftersom sekvensdiagram är mer inriktat mot objektorienterade språk så består diagrammen av komponenterna istället för objekt. Det är för att kunna ge en övergripande vy av systemet.  
 'Client' är webbläsaren och diagrammet börjar när användaren tryckt på login knappen.
 ![Sequence diagram för inloggning](http://i.imgur.com/5PpvSKI.png)   
 
 **Krav ID 8 - Rapport**  
-Efter inloggning kan användaren välja att skapa en rapport. När användaren trycker på Preview-knappen som tar användaren till /user/preview som hanteras av user.js. Där tas datan från API:erna ut och skickas tillbaka till klienten, som skapar rapporten.  
+Efter inloggning kan användaren välja att skapa en rapport. När användaren trycker på Preview-knappen som tar användaren till /user/preview som hanteras av [user.js](https://github.com/1DV611/effect-reklambyra/blob/master/routes/user.js). Där tas datan från API:erna ut och skickas tillbaka till klienten, som skapar rapporten.  
 
 Nedan är ett sekvensdiagram för detta. 'Client' är webbläsaren och diagrammet börjar när användaren är inloggad och trycker på Preview-knappen.  
 ![Sequence diagram för att skapa en rapport](http://i.imgur.com/pAZbsKZ.png)   
