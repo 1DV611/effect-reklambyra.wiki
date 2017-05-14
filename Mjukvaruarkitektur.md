@@ -20,8 +20,9 @@ Filerna är logiskt separerade med beskrivande namn.
 |--- [client](https://github.com/1DV611/effect-reklambyra/tree/master/client)   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- [css](https://github.com/1DV611/effect-reklambyra/tree/master/client/css)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- [js](https://github.com/1DV611/effect-reklambyra/tree/master/client/js)  
-|--- [model](https://github.com/1DV611/effect-reklambyra/tree/master/model)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- [APIs](https://github.com/1DV611/effect-reklambyra/tree/master/model/APIs)
+|--- [model](https://github.com/1DV611/effect-reklambyra/tree/master/model)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- [APIs](https://github.com/1DV611/effect-reklambyra/tree/master/model/APIs)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- [schemas](https://github.com/1DV611/effect-reklambyra/tree/master/model/schemas)  
 |--- [routes](https://github.com/1DV611/effect-reklambyra/tree/master/routes)  
 |--- [server](https://github.com/1DV611/effect-reklambyra/tree/master/server)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- [app.js](https://github.com/1DV611/effect-reklambyra/blob/master/server/app.js)  
@@ -60,4 +61,4 @@ Nedan är ett sekvensdiagram för detta. 'Client' är webbläsaren och diagramme
 ### Vidareutveckling  
 Koden för varje API är separerade i filer placerade i [model/APIs](https://github.com/1DV611/effect-reklambyra/tree/master/model/APIs). Dessa filer kallas sedan av [callAPIs.js](https://github.com/1DV611/effect-reklambyra/blob/master/model/callAPIs.js), där det kontrolleras vilka API:er som ska kallas.   
 Alla API:er skiljer sig åt när det gäller att få ut data så det är bäst att undersöka dokumentationen för varje API.  
-När ett nytt API ska stödjas behövs alltså [callAPIs.js](https://github.com/1DV611/effect-reklambyra/blob/master/model/callAPIs.js) uppdateras, en ny fil som kommunicerar med de nya API:et baserat på deras dokumentation ska läggas i [model/APIs](https://github.com/1DV611/effect-reklambyra/tree/master/model/APIs). Databasen måste också uppdateras för att stödja de nya API:et, vilket görs i databasscheman i [model/schemas](https://github.com/1DV611/effect-reklambyra/tree/master/model/schemas)
+När ett nytt API ska stödjas behövs alltså [callAPIs.js](https://github.com/1DV611/effect-reklambyra/blob/master/model/callAPIs.js) uppdateras, en ny fil som kommunicerar med de nya API:et baserat på deras dokumentation ska läggas i [model/APIs](https://github.com/1DV611/effect-reklambyra/tree/master/model/APIs). Databasen måste också uppdateras för att stödja de nya API:et, vilket görs i databasscheman i [model/schemas](https://github.com/1DV611/effect-reklambyra/tree/master/model/schemas). Det är också viktigt att beroende på om API:et kräver authentisering så behövs det göras en länk för användare att trycka på för bevilja att applikationen får tillgång till kontots uppgifter för de API:et.
