@@ -1,3 +1,12 @@
+#### w19 (Iteration 6, Construction)
+* Datum: 2017-05-14
+* Version: 89300c434d1a676fea970b17accfaa37c52875d3
+* Testkommando: `npm test` i Debian med geckodriver0_11_Linux.
+* Röda test:
+** 1) user should recieve an error message when entering bad credentials: expected 'YOUR ACCOUNT HAS BEEN BLOCKED AFTER MULTIPLE CONSECUTIVE LOGIN ATTEMPTS.' to equal 'WRONG EMAIL OR PASSWORD.'
+
+* Kommentar: Ett fel som dock inte har med applikationen att göra utan mer att user@example.com blivit blockerad p.g.a. för många misslyckade inloggningar. Ett potentiellt onödigt test.
+
 #### w18 (Iteration 5, Construction)
 * Datum: 2017-05-07
 * Version: e51f927d11da4263bcb3c5508e460a80d364b4cb
