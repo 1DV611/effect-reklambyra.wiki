@@ -44,13 +44,16 @@ HTML-rapporter eller länkar till PDF:er?
 
 # Nästa Möte
 
-Ska Instagram vara med? Finns som exempel login men inte i kravspec.
-Moz API ger inte tillgång till data om keywords? 
+-Ska Instagram vara med? Finns som exempel login men inte i kravspec.
+
+- Moz API ger inte tillgång till data om keywords? 
 https://moz.com/community/q/keywords-api
 - hur tar ni fram det manuellt idag och kan vi göra ett bra interface för er att spara in den datan med istället?
 https://moz.com/help/guides/moz-api/mozscape/api-reference/top-pages
 - finns inte med i deras API spec
+
 - Vi behöver ett adwords manager konto / API tokens.
+
 - Vad för typ av likes? För en page? har en kund flera pages? Isf samanfatta?
 - https://developers.facebook.com/docs/graph-api/reference/page/
 - fan_count / engagement? 
