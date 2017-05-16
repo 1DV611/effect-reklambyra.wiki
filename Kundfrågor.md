@@ -41,25 +41,23 @@ Tobias:
 * Hur vill kunden att presentationen av rapportsidan ska se ut? 
 HTML-rapporter eller länkar till PDF:er?
 
-
 # Nästa Möte
 
--Ska Instagram vara med? Finns som exempel login men inte i kravspec.
+- Ska Instagram vara med? Finns som exempel login men inte i kravspec.
+- För Instagram vad är kravet? Likes? Isf hur? Kan hämta ut senaste media och få totala likes, isf måste vi jämföra mot tidigare sparad data. Endast likes för media uppladdat aktuell månad? 
 
 - Moz API ger inte tillgång till data om keywords? 
 https://moz.com/community/q/keywords-api
 - hur tar ni fram det manuellt idag och kan vi göra ett bra interface för er att spara in den datan med istället?
 https://moz.com/help/guides/moz-api/mozscape/api-reference/top-pages
-- finns inte med i deras API spec
+- Finns inte med i deras API spec.
 
-- Vi behöver ett adwords manager konto / API tokens.
+- Vi behöver ett adWords manager konto / API tokens. (separat auth / api flow).
 
-- Vad för typ av likes? För en page? har en kund flera pages? Isf samanfatta?
 - https://developers.facebook.com/docs/graph-api/reference/page/
+- Vad för typ av likes? För en page? har en kund flera pages? Isf sammanfatta?
 - fan_count / engagement? 
-- vi behöver ett facebook konto som har Pages
-- För Instagram vad är kravet? Likes? Isf hur? Kan hämta ut senaste media och få totala likes, isf måste vi jämföra mot tidigare sparad data. Endast likes för media uppladdat aktuell månad? 
-- vi behöver ett linkedin konto
+- vi behöver ett Facebook konto som har Pages
+
+- Vi behöver ett LinkedIn konto
 - Ska Pinterest vara med? Det är med i en av rapporterna men inte i listan av sidorna vi fick.
-
-
