@@ -61,3 +61,5 @@ https://moz.com/help/guides/moz-api/mozscape/api-reference/top-pages
 
 - Vi behöver ett LinkedIn konto
 - Ska Pinterest vara med? Det är med i en av rapporterna men inte i listan av sidorna vi fick.
+
+- Twitter, followers för ett konto? Flera?
