@@ -89,7 +89,7 @@ För att aktivera [auth0](http://www.auth0.com):
 3. In settings you will obtain CLIENT_ID and CLIENT_SECRET vilket behövs läggas in i .env
 4. Sätt token endpoint auth method till Post 
 5. I allowed callback urls kan du lista live server och localhost om du vill utveckla lokalt:
-[auth0 callback config](https://github.com/1DV611/effect-reklambyra/blob/master/documentation/images/auth0CallbackUrls.png)
+![auth0 callback config](https://github.com/1DV611/effect-reklambyra/blob/master/documentation/images/auth0CallbackUrls.png)
 Dessa måste alltså uppdateras för rätt live server.
 6. allowed logouts urls ska vara http://localhost:3000/logout samt http://addressForLiveServer.com/logout
 7. För connections ska username-password-authentication vara aktiverat.
