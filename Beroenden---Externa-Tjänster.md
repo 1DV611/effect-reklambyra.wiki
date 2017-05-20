@@ -93,5 +93,19 @@ För att aktivera [auth0](http://www.auth0.com):
 Dessa måste alltså uppdateras för rätt live server.
 6. allowed logouts urls ska vara http://localhost:3000/logout samt http://addressForLiveServer.com/logout
 7. För connections ska username-password-authentication vara aktiverat.
-8. Klicka därefter på extensions i högra menyn och aktivera auth0 authorization extension. Det är denna modul som används för att hantera multi tenancy, dvs user/admin och ev. framtida roller. 
+8. Klicka därefter på extensions i högra menyn och aktivera auth0 authorization extension. Det är denna modul som används för att hantera multi tenancy, dvs user/admin och ev. framtida roller samt att skapa / ta bort användare. 
+
+##Google
+
+Använd google [cloud console](https://console.cloud.google.com/start) för att aktivera googles tjänster. 
+
+1. Välj select project och klicka sedan på + för att skapa. 
+2. Välj ditt nyskapade projekt i listan, klicka därefter på menyn till vänster, sedan API Manager. Därefter behöver du klicka på och aktivera dessa APIer:  
+ * AdSense Management API
+ * Analytics API
+ * Google Cloud Messaging
+ * Google+ API
+ * YouTube Analytics API
+3. Välj credentials i vänstermenyn, klicka på Create credentials, välj oauth2 credentials, spara ID och SECRET i .env
+4. Ställ in callback url till http://localhost:3000/auth/google/callback och eller liveserver url. 
 
