@@ -95,12 +95,12 @@ Dessa måste alltså uppdateras för rätt live server.
 7. För connections ska username-password-authentication vara aktiverat.
 8. Klicka därefter på extensions i högra menyn och aktivera auth0 authorization extension. Det är denna modul som används för att hantera multi tenancy, dvs user/admin och ev. framtida roller samt att skapa / ta bort användare. 
 
-#Social Channels
+# Social Channels
 Dessa har snarlik registreringsprocess. I princip är vad som behövs att du registererar applikationen med varje, får client_id och client_secret, ställer in vilka url appen kan användas (vilket är http://localhost:3000 samt ev. live server) och till vilken url de ska skicka credentials när auth går igenom. Alla dessa ligger konsekvent på http://appensaddress.com/auth/callback/google, /instagram, /facebook osv. 
 
 Google kommer därför beskrivas mer igående som ett demo. För varje kommer även ev. edge cases beskrivas. 
 
-##Google
+## Google
 
 Använd google [cloud console](https://console.cloud.google.com/start) för att aktivera googles tjänster. 
 
@@ -114,16 +114,16 @@ Använd google [cloud console](https://console.cloud.google.com/start) för att 
 3. Välj credentials i vänstermenyn, klicka på Create credentials, välj oauth2 credentials, spara ID och SECRET i .env
 4. Ställ in callback url till http://localhost:3000/auth/google/callback och eller liveserver url. 
 
-##Instagram
+## Instagram
 [instagram developer](https://www.instagram.com/developer/) Instagram använder en Sandbox i början vilket betyder att du bara kan få ut data för 10 användare som gått med på att vara i sandbox. För att komma ur den måste applikationen ligga live på ett icke-ip url och man behöver ansöka om att komma ur sandbox. 
 
-##Linkedin
+## Linkedin
 [linkedin developer](https://developer.linkedin.com/) välj alla Default Application Permissions. Använd Oauth 1.0a eftersom vår [passport-linkedin](https://www.npmjs.com/package/passport-linkedin) modul använder detta.
 
-##Twitter
+## Twitter
 [https://dev.twitter.com/](https://dev.twitter.com/) 
 
-##Facebook
+## Facebook
 [https://developers.facebook.com/](https://developers.facebook.com/) 
 
 
