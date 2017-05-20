@@ -70,14 +70,28 @@ Url inklusive användarnamn och lösenord. Du får ditt unika mlab url för varj
 ![mlab cred string](https://github.com/1DV611/effect-reklambyra/blob/master/documentation/images/mlabCredString.png)
 För detta exempel om ditt lösen är password och användarnamn är user och databasnamn apitest skriver du alltså MLAB_CREDENTIAL_STRING=mongodb://user:password@ds147069.mlab.com:47069/apitest
 
+# Beroenden
+
+## Mlab
+Detta är en tjänst som gör att ni slipper själva installera mongodb och kan köra databasen i molnet. Det gör att ni har enklare att välja hosting i framtiden. Det ger er även ett enkelt interface att skåda användardata i. Skapa ett gratis konto på [mlab.com](https://mlab.com) , därefter en databas, därefter en user och fyll i connection string enligt ovan. 
 
 
-
-
-
-### auth0
+## auth0
 
 Auth0 används för hantering av användare samt inloggning i applikationen. Vi har valt det som en extern tjänst för att ni ska få ett säkert inlogg och smidigt interface för att hantera era kunder samt lägga till nya. Auth0 stödjer även utökning av användarroller, för närvarande finns det Users och Admins enl. ursprunglig spec. 
 
 Auth0 används både på Klient och Server. På Klienten ligger auth0s lock.js script implementerat i login.handlebars. 
+
+För att aktivera [auth0](http://www.auth0.com):
+
+1. Skapa ett konto
+2. Gå därefter till dashboard och create client, välj regular web application.
+3. In settings you will obtain CLIENT_ID and CLIENT_SECRET vilket behövs läggas in i .env
+4. Sätt token endpoint auth method till Post 
+5. I allowed callback urls kan du lista live server och localhost om du vill utveckla lokalt:
+[auth0 callback config](https://github.com/1DV611/effect-reklambyra/blob/master/documentation/images/auth0CallbackUrls.png)
+Dessa måste alltså uppdateras för rätt live server.
+6. allowed logouts urls ska vara http://localhost:3000/logout samt http://addressForLiveServer.com/logout
+7. För connections ska username-password-authentication vara aktiverat.
+8. Klicka därefter på extensions i högra menyn och aktivera auth0 authorization extension. Det är denna modul som används för att hantera multi tenancy, dvs user/admin och ev. framtida roller. 
 
