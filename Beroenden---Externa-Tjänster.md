@@ -3,10 +3,15 @@ I detta dokument finner ni beskrivning kring de beroenden av externa tjänster s
 ## .env och Environment variabler
 
 En mycket viktig fil som inte finns i repot är en fil namngiven som ".env" i projektets root. Denna innehåller alla credentials för externatjänster. Den ska skapas som en textfil och inehålla följande:
+
 BASE_URL=
+
 SESSION_SECRET=
+
 AUTH0_CLIENT_ID=
+
 AUTH0_DOMAIN=
+
 AUTH0_CLIENT_SECRET=
 AUTH0_MGMT_API_AT=
 AUTH0_CALLBACK_URL=
