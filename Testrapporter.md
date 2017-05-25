@@ -1,3 +1,13 @@
+#### w20 (Iteration 7, Elaboration)
+* Datum: 2017-05-22
+* Version: bdb75adb9f487462d577c28b594712a29ff3858a
+* Testkommando: `npm test` i Debian med geckodriver0_11_Linux.
+* Röda test:
+** 1) user should recieve an error message when entering bad credentials: expected 'YOUR ACCOUNT HAS BEEN BLOCKED AFTER MULTIPLE CONSECUTIVE LOGIN ATTEMPTS.' to equal 'WRONG EMAIL OR PASSWORD.'
+** 2) accessing /user/reports should get redirected to /login
+
+* Kommentar: Samma som förra veckan, med skillnaden att en icke-inloggad användare inte längre blir redirected till /login när hen försöker visa lista på alla rapporter. Ännu ett rött test som ej anses vara ett fel.
+
 #### w19 (Iteration 6, Construction)
 * Datum: 2017-05-14
 * Version: 89300c434d1a676fea970b17accfaa37c52875d3
