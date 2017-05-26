@@ -59,7 +59,7 @@ Diagrammet när inloggning misslyckas är till största del detsamma. Skillnaden
 ![Sequence diagram för inloggning](http://i.imgur.com/kgsYaAV.png) 
 
 **Krav ID 8 - Rapport**  
-Efter inloggning kan användaren välja att skapa en rapport. När användaren trycker på Preview-knappen som tar användaren till /user/preview som hanteras av [user.js](https://github.com/1DV611/effect-reklambyra/blob/master/routes/user.js). Där tas datan från API:erna ut och skickas tillbaka till klienten, som skapar rapporten.  
+Efter inloggning kan användaren välja att skapa en rapport. Från /user/dashboard kan användaren välja månad, år, samt vilka API:er som ska vara med och sedan trycka på Preview-knappen, vilket tar användaren till /user/report/[month]/[year] som hanteras av [user.js](https://github.com/1DV611/effect-reklambyra/blob/master/routes/user.js). Där tas API-datan ut från databasen och skickas tillbaka till klienten. Därefter kan användaren välja 'Create Report' för att skapa rapporten.  
 
 Nedan är ett sekvensdiagram för detta. 'Client' är webbläsaren och diagrammet börjar när användaren är inloggad och trycker på Preview-knappen.  
 ![Sequence diagram för att skapa en rapport](http://i.imgur.com/pAZbsKZ.png)   
