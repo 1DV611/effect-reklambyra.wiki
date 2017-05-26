@@ -55,6 +55,9 @@ Nedan är ett sekvensdiagram som beskriver detta. Eftersom sekvensdiagram är me
 'Client' är webbläsaren och diagrammet börjar när användaren tryckt på login knappen.
 ![Sequence diagram för inloggning](http://i.imgur.com/5PpvSKI.png)   
 
+Diagrammet när inloggning misslyckas är till största del detsamma. Skillnaden är att användaren omdirigeras till en "felsida" istället för /user.
+![Sequence diagram för inloggning](http://i.imgur.com/kgsYaAV.png) 
+
 **Krav ID 8 - Rapport**  
 Efter inloggning kan användaren välja att skapa en rapport. När användaren trycker på Preview-knappen som tar användaren till /user/preview som hanteras av [user.js](https://github.com/1DV611/effect-reklambyra/blob/master/routes/user.js). Där tas datan från API:erna ut och skickas tillbaka till klienten, som skapar rapporten.  
 
