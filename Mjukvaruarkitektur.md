@@ -23,12 +23,11 @@ Vi siktar på en någorlunda lös koppling mellan servern och klienten, därför
 Filerna är logiskt separerade med beskrivande namn.   
 |--- [client](https://github.com/1DV611/effect-reklambyra/tree/master/client)   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- [css](https://github.com/1DV611/effect-reklambyra/tree/master/client/css)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- [js](https://github.com/1DV611/effect-reklambyra/tree/master/client/js)  
-|--- [model](https://github.com/1DV611/effect-reklambyra/tree/master/model)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- [APIs](https://github.com/1DV611/effect-reklambyra/tree/master/model/APIs)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- [schemas](https://github.com/1DV611/effect-reklambyra/tree/master/model/schemas)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- [js](https://github.com/1DV611/effect-reklambyra/tree/master/client/js)   
 |--- [routes](https://github.com/1DV611/effect-reklambyra/tree/master/routes)  
 |--- [server](https://github.com/1DV611/effect-reklambyra/tree/master/server)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- [APIs](https://github.com/1DV611/effect-reklambyra/tree/master/server/APIs)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- [databaseOperations](https://github.com/1DV611/effect-reklambyra/tree/master/server/databaseOperations)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- [app.js](https://github.com/1DV611/effect-reklambyra/blob/master/server/app.js)  
 |--- [tests](https://github.com/1DV611/effect-reklambyra/tree/master/tests)  
 |--- [views](https://github.com/1DV611/effect-reklambyra/tree/master/views)  
@@ -36,7 +35,7 @@ Filerna är logiskt separerade med beskrivande namn.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- [partials](https://github.com/1DV611/effect-reklambyra/tree/master/views/partials)  
 
 Klientkoden som css & klientjavascripten ligger under [/client](https://github.com/1DV611/effect-reklambyra/tree/master/client),  
-Express.js routrarna ligger under /routes[/routes](https://github.com/1DV611/effect-reklambyra/tree/master/routes),  
+Express.js routrarna ligger under [/routes](https://github.com/1DV611/effect-reklambyra/tree/master/routes),  
 [app.js](https://github.com/1DV611/effect-reklambyra/blob/master/server/app.js) som startar servern ligger under [/server](https://github.com/1DV611/effect-reklambyra/tree/master/server),     
 testkod ligger under [/tests](https://github.com/1DV611/effect-reklambyra/tree/master/tests),  
 och handlebarstemplates/renderingsfiler ligger under [/views](https://github.com/1DV611/effect-reklambyra/tree/master/views).  
