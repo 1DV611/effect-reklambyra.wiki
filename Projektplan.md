@@ -19,7 +19,7 @@ Contact: Erik Wallberg, erik@effectreklam.se
 
 
 ## Syfte
-Syftet med X är att lösa problemet med (...).
+Syftet är att låta bygga en applikation som automatiserar det idag manuella arbetet att inhämta statistik från ovan nämnda tjänster och som även erbjuder funktioner för presentation och möjlighet att spara presentationen.
 
 ## Projektets övergripande mål
 
