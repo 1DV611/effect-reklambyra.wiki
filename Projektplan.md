@@ -23,6 +23,10 @@ Syftet är att låta bygga en applikation som automatiserar det idag manuella ar
 
 ## Projektets övergripande mål
 
+* Skapa en applikation som ska hämta data ifrån kunders konton på sociala medier, annons- och analystjänster och erbjuda möjligheten att spara ner rapporter till PDF.
+* Applikationen som skapas under projektet ska presentera informationen från sociala medier genom en sammanställning på ett grafiskt tilltalande sätt - motsvarande den rapport som idag används (se exempel i [bilaga 1](https://drive.google.com/open?id=0Bx-IzqAzLZAeLU8xRzBsOTZ3TnBLa2ExUy1QRzVEWm1OVGtR)).
+
+
 ## Resursplan
 180 timmar x 5 studenter
 
