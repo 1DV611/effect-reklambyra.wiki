@@ -15,7 +15,8 @@ Contact: Erik Wallberg, erik@effectreklam.se
  - TBA: Lars Wöldern (lw222ii)
 
 ## Bakgrund
-ER har sett ett ökat behov av....(..)
+[Effect Reklambyrå AB](http://effectreklam.se/) (ER) hämtar varje månad ut statistik manuellt från sociala medier (exempelvis [Facebook](https://sv-se.facebook.com/), [Instagram](https://www.instagram.com/), [Pinterest](https://www.pinterest.se/) m.fl.),  analysverktyg (exempelvis [Tynt](https://sv.wordpress.org/plugins/tynt-insight-for-wordpress/), [Google Analytics](https://analytics.google.com/) m.fl.) och analyser från annonseringstjänster som [Google Adwords](http://www.google.se/adwords/) för sina kunders räkning. Statistiken sammanställs därefter manuellt i en rapport av ER som även inkluderar rekommendationer och tips till förbättringar av kundernas sociala närvaro (se exempel i [bilaga 1](#bilaga-1)).
+
 
 ## Syfte
 Syftet med X är att lösa problemet med (...).
