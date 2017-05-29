@@ -10,6 +10,8 @@ BASE_URL=
 
 SESSION_SECRET=
 
+CRYPTOJS_SECRET=
+
 AUTH0_CLIENT_ID=
 
 AUTH0_DOMAIN=
@@ -61,6 +63,10 @@ För att köra appen lokalt kan denna vara BASE_URL=http://localhost:3000. Vid p
 
 ###SESSION_SECRET
 Används för att kryptera session cookies. Generera valfri string, längre är bättre. 
+
+###CRYPTOJS_SECRET
+Används för att kryptera delar av ApiAccess-objektet som är kopplat till varje användare. 
+Generera valfri string, längre är bättre. 
 
 ###AUTH_CALLBACK_URL
 För development: AUTH0_CALLBACK_URL=http://localhost:3000/callback. Tänk på att denna måste ha fullständigt url vid live. 
