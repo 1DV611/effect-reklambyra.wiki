@@ -13,6 +13,8 @@ Serverns jobb är att kommunicera med de olika API:erna, plocka ut relevant data
 
 Serven använder Express.js ramverket som grund för routning bland annat.
 
+Databasstrukturen hittar ni [här](https://drive.google.com/open?id=0Bx-IzqAzLZAeRXlUVURyRWVSZXM).
+
 ### Klient  
 Klientdelen är såklart det användarna ser när de använder systemet. Det sköter användargränssnittet och använder JavaScript, HTML, CSS, och Bootstrap.js för att rendera sidorna. När användaren loggat in kan de välja vad de vill ha ut från API:erna. Sedan använder klienten API-datan, som hämtas och skickas till klienten av servern, för att göra en rapport i form av PDF-fil till användaren med hjälp av ett bibliotek/ramverk.   
 Chart.js kommer att användas för att rendera snygga tabeller och av API-datan.   
