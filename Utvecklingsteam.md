@@ -1,10 +1,7 @@
-### Testning: 
-* Peter
+## Utvecklingsteam Inception - Elaboration - Construction: 
 
-### Front-end & TDD:
-* Meri
-* Tobias
+![Utvecklingsteam1](http://i.imgur.com/PcJoaQc.png)
 
-### Back-end & TDD:
-* Lars
-* Rasmus
+## Utvecklingsteam Construction - Transition:
+
+![Utvecklingsteam2](http://i.imgur.com/DEtizd4.png)
