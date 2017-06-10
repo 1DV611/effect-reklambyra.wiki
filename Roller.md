@@ -1,5 +1,1 @@
-* Projektledare: Tobias
-* Testansvarig: Peter
-* Tekniskt-ansvarig: Rasmus
-* Kund/Krav-ansvarig: Meri
-* Backup kundkontakt: Lars
+![Roller](http://i.imgur.com/MHsAoBI.png)
