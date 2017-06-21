@@ -18,7 +18,7 @@ Tips! [Waffle Time Tracking Integration](https://toggl.com/waffle-time-tracking)
 
 <br>
 
-[Summering (v. 12-23)](https://drive.google.com/open?id=0Bx-IzqAzLZAeRFBwQ0l2QmU2a2s)<br>
+[Summering (v. 12-24)](https://drive.google.com/open?id=0Bx-IzqAzLZAeanlRbHd2RWxhN0k)<br>
 [Tidigare summeringar](https://drive.google.com/open?id=0Bx-IzqAzLZAeMk5saGxodmQyVVk)<br>
 
 
@@ -35,6 +35,7 @@ Tips! [Waffle Time Tracking Integration](https://toggl.com/waffle-time-tracking)
 [Vecka 21 (Iteration 9, Transition)](https://drive.google.com/open?id=0Bx-IzqAzLZAeNDNQRDhVUWNCMms)<br>
 [Vecka 22 (Iteration 10, Transition)](https://drive.google.com/open?id=0Bx-IzqAzLZAeRk1xVlNZeUVXVlk)<br>
 [Vecka 23 (Iteration 11, Completion)](https://drive.google.com/open?id=0Bx-IzqAzLZAeR244M19kUjd3SEU)<br>
+[Vecka 24 (Iteration 12, Completion)](https://drive.google.com/open?id=0Bx-IzqAzLZAeQ2Yya2tsbnNLYjA)<br>
 
 
 
