@@ -71,6 +71,9 @@ Generera valfri string, längre är bättre.
 ###AUTH_CALLBACK_URL
 För development: AUTH0_CALLBACK_URL=http://localhost:3000/callback. Tänk på att denna måste ha fullständigt url vid live. 
 
+###AUTH0_MGMT_API_AT
+Information om hur man skapar och hämtar token finns här: https://auth0.com/docs/api/management/v2/tokens
+
 ###MLAB_CREDENTIAL_STRING
 Url inklusive användarnamn och lösenord. Du får ditt unika mlab url för varje databas du skapar och kan se det i ditt mlab interface enligt denna bild:
 ![mlab cred string](https://github.com/1DV611/effect-reklambyra/blob/master/documentation/images/mlabCredString.png)
